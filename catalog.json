@@ -1,22 +1,9 @@
 {
-  "generated_at": "2026-11-28T04:06:44.517Z",
+  "generated_at": "2026-11-29T04:07:29.216Z",
   "sections": {
     "new": [
       {
         "id": 2,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 3,
         "tmdbId": 1423191,
         "title": "Resident Evil",
         "year": "2026",
@@ -26,6 +13,19 @@
         "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 3,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
         "section": "new"
       },
       {
@@ -74,7 +74,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "7.4",
+        "rating": "7.2",
         "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg') center/cover",
@@ -108,6 +108,19 @@
       },
       {
         "id": 10,
+        "tmdbId": 1406492,
+        "title": "La venganza del Charro Negro",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Fantasy / Horror",
+        "rating": "7.0",
+        "tagline": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
+        "detail": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tLshatfzePSxL77SddT64HUPjVG.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 11,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -118,37 +131,11 @@
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
         "section": "new"
-      },
-      {
-        "id": 11,
-        "tmdbId": 1514026,
-        "title": "Buddy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Fantasy",
-        "rating": "6.7",
-        "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-        "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
-        "section": "new"
       }
     ],
     "kills": [
       {
         "id": 12,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 13,
         "tmdbId": 1423191,
         "title": "Resident Evil",
         "year": "2026",
@@ -158,6 +145,19 @@
         "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 13,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -227,6 +227,19 @@
       },
       {
         "id": 19,
+        "tmdbId": 14836,
+        "title": "Coraline",
+        "year": "2009",
+        "type": "Movie",
+        "genre": "Fantasy / Horror",
+        "rating": "8.0",
+        "tagline": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+        "detail": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 20,
         "tmdbId": 1375646,
         "title": "Colony",
         "year": "2026",
@@ -239,7 +252,7 @@
         "section": "kills"
       },
       {
-        "id": 20,
+        "id": 21,
         "tmdbId": 1291595,
         "title": "Insidious: Out of the Further",
         "year": "2026",
@@ -249,19 +262,6 @@
         "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 21,
-        "tmdbId": 940721,
-        "title": "Godzilla Minus One",
-        "year": "2023",
-        "type": "Movie",
-        "genre": "Sci-Fi / Horror",
-        "rating": "7.6",
-        "tagline": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-        "detail": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/2E2WTX0TJEflAged6kzErwqX1kt.jpg') center/cover",
         "section": "kills"
       }
     ],
@@ -533,19 +533,6 @@
   "items": [
     {
       "id": 2,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 3,
       "tmdbId": 1423191,
       "title": "Resident Evil",
       "year": "2026",
@@ -555,6 +542,19 @@
       "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 3,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
       "section": "new"
     },
     {
@@ -603,7 +603,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "7.4",
+      "rating": "7.2",
       "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg') center/cover",
@@ -637,6 +637,19 @@
     },
     {
       "id": 10,
+      "tmdbId": 1406492,
+      "title": "La venganza del Charro Negro",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Fantasy / Horror",
+      "rating": "7.0",
+      "tagline": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
+      "detail": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tLshatfzePSxL77SddT64HUPjVG.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 11,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -649,33 +662,7 @@
       "section": "new"
     },
     {
-      "id": 11,
-      "tmdbId": 1514026,
-      "title": "Buddy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Fantasy",
-      "rating": "6.7",
-      "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
-      "section": "new"
-    },
-    {
       "id": 12,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 13,
       "tmdbId": 1423191,
       "title": "Resident Evil",
       "year": "2026",
@@ -685,6 +672,19 @@
       "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 13,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -754,6 +754,19 @@
     },
     {
       "id": 19,
+      "tmdbId": 14836,
+      "title": "Coraline",
+      "year": "2009",
+      "type": "Movie",
+      "genre": "Fantasy / Horror",
+      "rating": "8.0",
+      "tagline": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+      "detail": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 20,
       "tmdbId": 1375646,
       "title": "Colony",
       "year": "2026",
@@ -766,7 +779,7 @@
       "section": "kills"
     },
     {
-      "id": 20,
+      "id": 21,
       "tmdbId": 1291595,
       "title": "Insidious: Out of the Further",
       "year": "2026",
@@ -776,19 +789,6 @@
       "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 21,
-      "tmdbId": 940721,
-      "title": "Godzilla Minus One",
-      "year": "2023",
-      "type": "Movie",
-      "genre": "Sci-Fi / Horror",
-      "rating": "7.6",
-      "tagline": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-      "detail": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/2E2WTX0TJEflAged6kzErwqX1kt.jpg') center/cover",
       "section": "kills"
     },
     {
