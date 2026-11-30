@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:07:29.216Z",
+  "generated_at": "2026-11-30T04:30:26.719Z",
   "sections": {
     "new": [
       {
@@ -17,19 +17,6 @@
       },
       {
         "id": 3,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 4,
         "tmdbId": 1741617,
         "title": "Hansel & Gretel's Halloween",
         "year": "2026",
@@ -42,13 +29,26 @@
         "section": "new"
       },
       {
+        "id": 4,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+        "section": "new"
+      },
+      {
         "id": 5,
         "tmdbId": 1507696,
         "title": "Apocalypse Z: New World",
         "year": "2026",
         "type": "Movie",
         "genre": "Thriller / Horror",
-        "rating": "6.1",
+        "rating": "6.2",
         "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
         "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
@@ -56,6 +56,19 @@
       },
       {
         "id": 6,
+        "tmdbId": 1496696,
+        "title": "Breeder",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.1",
+        "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+        "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 7,
         "tmdbId": 1244523,
         "title": "Beware Boiúna",
         "year": "2026",
@@ -68,46 +81,7 @@
         "section": "new"
       },
       {
-        "id": 7,
-        "tmdbId": 1496696,
-        "title": "Breeder",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.2",
-        "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-        "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg') center/cover",
-        "section": "new"
-      },
-      {
         "id": 8,
-        "tmdbId": 1813355,
-        "title": "A Story of Derry",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Mystery",
-        "rating": "6.7",
-        "tagline": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-        "detail": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 9,
-        "tmdbId": 1492566,
-        "title": "Dracula Eternal",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "5.1",
-        "tagline": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
-        "detail": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qDFHLI5s1o7TgeBN4wSPrvJN8D5.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 10,
         "tmdbId": 1406492,
         "title": "La venganza del Charro Negro",
         "year": "2026",
@@ -120,7 +94,7 @@
         "section": "new"
       },
       {
-        "id": 11,
+        "id": 9,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -130,6 +104,32 @@
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 10,
+        "tmdbId": 1492566,
+        "title": "Dracula Eternal",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "5.1",
+        "tagline": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
+        "detail": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qDFHLI5s1o7TgeBN4wSPrvJN8D5.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 11,
+        "tmdbId": 1813355,
+        "title": "A Story of Derry",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Mystery",
+        "rating": "6.7",
+        "tagline": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+        "detail": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg') center/cover",
         "section": "new"
       }
     ],
@@ -167,7 +167,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Thriller / Horror",
-        "rating": "6.1",
+        "rating": "6.2",
         "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
         "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
@@ -201,19 +201,6 @@
       },
       {
         "id": 17,
-        "tmdbId": 1514026,
-        "title": "Buddy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Fantasy",
-        "rating": "6.7",
-        "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-        "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 18,
         "tmdbId": 1381071,
         "title": "Godzilla Minus Zero",
         "year": "2026",
@@ -226,20 +213,20 @@
         "section": "kills"
       },
       {
-        "id": 19,
-        "tmdbId": 14836,
-        "title": "Coraline",
-        "year": "2009",
+        "id": 18,
+        "tmdbId": 1514026,
+        "title": "Buddy",
+        "year": "2026",
         "type": "Movie",
-        "genre": "Fantasy / Horror",
-        "rating": "8.0",
-        "tagline": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
-        "detail": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg') center/cover",
+        "genre": "Horror / Fantasy",
+        "rating": "6.7",
+        "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+        "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
         "section": "kills"
       },
       {
-        "id": 20,
+        "id": 19,
         "tmdbId": 1375646,
         "title": "Colony",
         "year": "2026",
@@ -252,7 +239,7 @@
         "section": "kills"
       },
       {
-        "id": 21,
+        "id": 20,
         "tmdbId": 1291595,
         "title": "Insidious: Out of the Further",
         "year": "2026",
@@ -262,6 +249,19 @@
         "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 21,
+        "tmdbId": 14836,
+        "title": "Coraline",
+        "year": "2009",
+        "type": "Movie",
+        "genre": "Fantasy / Horror",
+        "rating": "8.0",
+        "tagline": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+        "detail": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg') center/cover",
         "section": "kills"
       }
     ],
@@ -312,7 +312,7 @@
         "year": "2026",
         "type": "TV",
         "genre": "Mystery",
-        "rating": "9.5",
+        "rating": "8.9",
         "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
         "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
@@ -385,15 +385,15 @@
       },
       {
         "id": 31,
-        "tmdbId": 21728,
-        "title": "The Alfred Hitchcock Hour",
-        "year": "1962",
+        "tmdbId": 62286,
+        "title": "Fear the Walking Dead",
+        "year": "2015",
         "type": "TV",
-        "genre": "Crime / Mystery",
-        "rating": "7.9",
-        "tagline": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
-        "detail": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6bnJU1YmobWBNokjLruUsZ6cykC.jpg') center/cover",
+        "genre": "Horror",
+        "rating": "7.6",
+        "tagline": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
+        "detail": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/eKt4ELpQZUKGZCKIDobEbwHwk3I.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -546,19 +546,6 @@
     },
     {
       "id": 3,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 4,
       "tmdbId": 1741617,
       "title": "Hansel & Gretel's Halloween",
       "year": "2026",
@@ -571,13 +558,26 @@
       "section": "new"
     },
     {
+      "id": 4,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+      "section": "new"
+    },
+    {
       "id": 5,
       "tmdbId": 1507696,
       "title": "Apocalypse Z: New World",
       "year": "2026",
       "type": "Movie",
       "genre": "Thriller / Horror",
-      "rating": "6.1",
+      "rating": "6.2",
       "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
       "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
@@ -585,6 +585,19 @@
     },
     {
       "id": 6,
+      "tmdbId": 1496696,
+      "title": "Breeder",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.1",
+      "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 7,
       "tmdbId": 1244523,
       "title": "Beware Boiúna",
       "year": "2026",
@@ -597,46 +610,7 @@
       "section": "new"
     },
     {
-      "id": 7,
-      "tmdbId": 1496696,
-      "title": "Breeder",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.2",
-      "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg') center/cover",
-      "section": "new"
-    },
-    {
       "id": 8,
-      "tmdbId": 1813355,
-      "title": "A Story of Derry",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Mystery",
-      "rating": "6.7",
-      "tagline": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-      "detail": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 9,
-      "tmdbId": 1492566,
-      "title": "Dracula Eternal",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "5.1",
-      "tagline": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
-      "detail": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qDFHLI5s1o7TgeBN4wSPrvJN8D5.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 10,
       "tmdbId": 1406492,
       "title": "La venganza del Charro Negro",
       "year": "2026",
@@ -649,7 +623,7 @@
       "section": "new"
     },
     {
-      "id": 11,
+      "id": 9,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -659,6 +633,32 @@
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 10,
+      "tmdbId": 1492566,
+      "title": "Dracula Eternal",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "5.1",
+      "tagline": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
+      "detail": "When her friend falls ill and her fiancé mysteriously vanishes, a woman’s peaceful summer getaway becomes a desperate battle against an ancient evil.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qDFHLI5s1o7TgeBN4wSPrvJN8D5.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 11,
+      "tmdbId": 1813355,
+      "title": "A Story of Derry",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Mystery",
+      "rating": "6.7",
+      "tagline": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+      "detail": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg') center/cover",
       "section": "new"
     },
     {
@@ -694,7 +694,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Thriller / Horror",
-      "rating": "6.1",
+      "rating": "6.2",
       "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
       "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
@@ -728,19 +728,6 @@
     },
     {
       "id": 17,
-      "tmdbId": 1514026,
-      "title": "Buddy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Fantasy",
-      "rating": "6.7",
-      "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 18,
       "tmdbId": 1381071,
       "title": "Godzilla Minus Zero",
       "year": "2026",
@@ -753,20 +740,20 @@
       "section": "kills"
     },
     {
-      "id": 19,
-      "tmdbId": 14836,
-      "title": "Coraline",
-      "year": "2009",
+      "id": 18,
+      "tmdbId": 1514026,
+      "title": "Buddy",
+      "year": "2026",
       "type": "Movie",
-      "genre": "Fantasy / Horror",
-      "rating": "8.0",
-      "tagline": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
-      "detail": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg') center/cover",
+      "genre": "Horror / Fantasy",
+      "rating": "6.7",
+      "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+      "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
       "section": "kills"
     },
     {
-      "id": 20,
+      "id": 19,
       "tmdbId": 1375646,
       "title": "Colony",
       "year": "2026",
@@ -779,7 +766,7 @@
       "section": "kills"
     },
     {
-      "id": 21,
+      "id": 20,
       "tmdbId": 1291595,
       "title": "Insidious: Out of the Further",
       "year": "2026",
@@ -789,6 +776,19 @@
       "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 21,
+      "tmdbId": 14836,
+      "title": "Coraline",
+      "year": "2009",
+      "type": "Movie",
+      "genre": "Fantasy / Horror",
+      "rating": "8.0",
+      "tagline": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+      "detail": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -837,7 +837,7 @@
       "year": "2026",
       "type": "TV",
       "genre": "Mystery",
-      "rating": "9.5",
+      "rating": "8.9",
       "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
       "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
@@ -910,15 +910,15 @@
     },
     {
       "id": 31,
-      "tmdbId": 21728,
-      "title": "The Alfred Hitchcock Hour",
-      "year": "1962",
+      "tmdbId": 62286,
+      "title": "Fear the Walking Dead",
+      "year": "2015",
       "type": "TV",
-      "genre": "Crime / Mystery",
-      "rating": "7.9",
-      "tagline": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
-      "detail": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6bnJU1YmobWBNokjLruUsZ6cykC.jpg') center/cover",
+      "genre": "Horror",
+      "rating": "7.6",
+      "tagline": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
+      "detail": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/eKt4ELpQZUKGZCKIDobEbwHwk3I.jpg') center/cover",
       "section": "tv"
     },
     {

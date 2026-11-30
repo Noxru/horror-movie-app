@@ -1,103 +1,135 @@
 {
   "adult": false,
-  "backdrop_path": "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+  "backdrop_path": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
   "created_by": [
     {
-      "id": 1179422,
-      "credit_id": "57599b039251410a99001cce",
-      "name": "Ross Duffer",
-      "original_name": "Ross Duffer",
-      "gender": 2,
-      "profile_path": "/AnZhpHzHKy0IWwn9KxkukXXWNte.jpg"
+      "id": 1378093,
+      "credit_id": "600e8b24d55c3d003d70bf3a",
+      "name": "Ashley Lyle",
+      "original_name": "Ashley Lyle",
+      "gender": 1,
+      "profile_path": null
     },
     {
-      "id": 1179419,
-      "credit_id": "57599b0e925141378a002c87",
-      "name": "Matt Duffer",
-      "original_name": "Matt Duffer",
+      "id": 1378092,
+      "credit_id": "600e8b28cb8028003f05aecb",
+      "name": "Bart Nickerson",
+      "original_name": "Bart Nickerson",
       "gender": 2,
-      "profile_path": "/xaBSTbWWVmKcZN5RoIzPiF5RzZj.jpg"
+      "profile_path": "/iXNgnuL8ZqTKuyCp1CFMBJoOdXc.jpg"
     }
   ],
   "episode_run_time": [],
-  "first_air_date": "2016-07-15",
+  "first_air_date": "2021-11-14",
   "genres": [
     {
-      "id": 10759,
-      "name": "Action & Adventure"
+      "id": 18,
+      "name": "Drama"
     },
     {
       "id": 9648,
       "name": "Mystery"
-    },
-    {
-      "id": 10765,
-      "name": "Sci-Fi & Fantasy"
     }
   ],
-  "homepage": "https://www.netflix.com/title/80057281",
-  "id": 66732,
-  "in_production": false,
+  "homepage": "https://www.paramountplus.com/shows/yellowjackets/",
+  "id": 117488,
+  "in_production": true,
   "languages": [
     "en"
   ],
-  "last_air_date": "2025-12-31",
+  "last_air_date": "2026-11-22",
   "last_episode_to_air": {
-    "id": 5607051,
-    "name": "Chapter Eight: The Rightside Up",
-    "overview": "As Vecna prepares to destroy the world as we know it, the party must put everything on the line to defeat him once and for all.",
-    "vote_average": 7.014,
-    "vote_count": 285,
-    "air_date": "2025-12-31",
-    "episode_number": 8,
-    "episode_type": "finale",
+    "id": 7705252,
+    "name": "Hivemind",
+    "overview": "Everyone comes home. Not everyone comes back. That's what the therapists are gonna tell you, anyway. Tonight, the team faces an inquisition sooner than they ever imagined.",
+    "vote_average": 8.6,
+    "vote_count": 8,
+    "air_date": "2026-11-22",
+    "episode_number": 1,
+    "episode_type": "standard",
     "production_code": "",
-    "runtime": 129,
-    "season_number": 5,
-    "show_id": 66732,
-    "still_path": "/kP23RWbUWM6vGhT9PxFyP5VT3y4.jpg"
+    "runtime": 60,
+    "season_number": 4,
+    "show_id": 117488,
+    "still_path": "/tFTE0vdZ7A6bSwuXaqxo4rYMGvm.jpg"
   },
-  "name": "Stranger Things",
-  "next_episode_to_air": null,
+  "name": "Yellowjackets",
+  "next_episode_to_air": {
+    "id": 7951097,
+    "name": "Human Interest",
+    "overview": "Here we see that Natalie's return from walking in the spiderwebs isn't the salvation it once seemed, especially for Shauna. With new neighbors, a change in leadership, and the pressures of society all bearing down, you better light your candles.",
+    "vote_average": 10,
+    "vote_count": 1,
+    "air_date": "2026-11-29",
+    "episode_number": 2,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 60,
+    "season_number": 4,
+    "show_id": 117488,
+    "still_path": "/vaGyVn9uTp7A6f3xzMZZehU0KWN.jpg"
+  },
   "networks": [
     {
-      "id": 213,
-      "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
-      "name": "Netflix",
-      "origin_country": ""
+      "id": 67,
+      "logo_path": "/257LvQnSLHJAWf6rtJjJbxRkJhL.png",
+      "name": "Showtime",
+      "origin_country": "US"
+    },
+    {
+      "id": 6631,
+      "logo_path": "/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png",
+      "name": "Paramount+ with Showtime",
+      "origin_country": "US"
     }
   ],
-  "number_of_episodes": 42,
-  "number_of_seasons": 5,
+  "number_of_episodes": 39,
+  "number_of_seasons": 4,
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_name": "Stranger Things",
-  "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
-  "popularity": 113.4662,
-  "poster_path": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+  "original_name": "Yellowjackets",
+  "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+  "popularity": 73.7575,
+  "poster_path": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
   "production_companies": [
     {
-      "id": 2575,
-      "logo_path": "/9YJrHYlcfHtwtulkFMAies3aFEl.png",
-      "name": "21 Laps Entertainment",
-      "origin_country": "US"
+      "id": 8147,
+      "logo_path": "/q6HOAdSNgCbeOqwoMVRc6REgbXF.png",
+      "name": "Entertainment One",
+      "origin_country": "CA"
     },
     {
-      "id": 170090,
+      "id": 164567,
       "logo_path": null,
-      "name": "Monkey Massacre Productions",
+      "name": "Beer Christmas",
       "origin_country": "US"
     },
     {
-      "id": 184664,
-      "logo_path": "/4qv40ryAKUzvwptbv13eXUAl1Wm.png",
-      "name": "Upside Down Pictures",
+      "id": 164568,
+      "logo_path": null,
+      "name": "Lock Jaw",
+      "origin_country": ""
+    },
+    {
+      "id": 4343,
+      "logo_path": "/rXq1B1Hnkdnw6soz1zoGcslK3wb.png",
+      "name": "Showtime Networks",
+      "origin_country": "US"
+    },
+    {
+      "id": 28523,
+      "logo_path": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
+      "name": "Lionsgate Television",
       "origin_country": "US"
     }
   ],
   "production_countries": [
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    },
     {
       "iso_3166_1": "US",
       "name": "United States"
@@ -105,54 +137,54 @@
   ],
   "seasons": [
     {
-      "air_date": "2016-07-15",
-      "episode_count": 8,
-      "id": 77680,
+      "air_date": "2022-07-19",
+      "episode_count": 12,
+      "id": 349382,
+      "name": "Specials",
+      "overview": "The cast of Yellowjackets breaks down the episodes of season 2",
+      "poster_path": "/bDUEqyVi2xaSBf1CY8l6u3O3kVP.jpg",
+      "season_number": 0,
+      "vote_average": 0
+    },
+    {
+      "air_date": "2021-11-14",
+      "episode_count": 10,
+      "id": 178264,
       "name": "Season 1",
-      "overview": "Strange things are afoot in Hawkins, Indiana, where a young boy's sudden disappearance unearths a young girl with otherworldly powers.",
-      "poster_path": "/oHu8CAhFkGgGNkANgdl59BrIRAb.jpg",
+      "overview": "A thriving high school girls soccer squad is left stranded in the northern wilderness after a plane crash and descend into savage clans, where survival becomes even more important than the team.",
+      "poster_path": "/XtnjzjjFAnmTEiDk4xu7diCvMF.jpg",
       "season_number": 1,
-      "vote_average": 8.5
+      "vote_average": 7.6
     },
     {
-      "air_date": "2017-10-27",
+      "air_date": "2023-03-26",
       "episode_count": 9,
-      "id": 83248,
-      "name": "Stranger Things 2",
-      "overview": "It's been nearly a year since Will's strange disappearance. But life's hardly back to normal in Hawkins. Not even close.",
-      "poster_path": "/lXS60geme1LlEob5Wgvj3KilClA.jpg",
+      "id": 304399,
+      "name": "Season 2",
+      "overview": "The Yellowjackets barely made it through summer in the woods, but now as winter begins to bite, hunger and desperation threatens to turn into full-on psychosis. Meanwhile, twenty-five years later, each survivor must ask themselves—is the darkness coming for them, or is it coming from them?",
+      "poster_path": "/o4Ql7oU2W3U8RyeDoSREDdKvTlq.jpg",
       "season_number": 2,
-      "vote_average": 8.2
+      "vote_average": 7.2
     },
     {
-      "air_date": "2019-07-04",
-      "episode_count": 8,
-      "id": 115216,
-      "name": "Stranger Things 3",
-      "overview": "Budding romance. A brand-new mall. And rabid rats running toward danger. It's the summer of 1985 in Hawkins ... and one summer can change everything.",
-      "poster_path": "/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg",
+      "air_date": "2025-02-16",
+      "episode_count": 10,
+      "id": 429246,
+      "name": "Season 3",
+      "overview": "In season three, as summer arrives, the Yellowjackets face a fragile victory—the brutal winter that nearly claimed them is finally behind them, but distrust in leadership and tension within the team jeopardize their chances of being rescued. In the present, long-buried secrets from their pasts begin to surface. As the women fight to keep their lives from unraveling, they must confront a chilling question: who are they really, and what dark truths are they hiding from each other and themselves?",
+      "poster_path": "/agBOgS5q1QxvaiM8TDzNTnq2EIs.jpg",
       "season_number": 3,
-      "vote_average": 8.2
+      "vote_average": 7
     },
     {
-      "air_date": "2022-05-27",
-      "episode_count": 9,
-      "id": 163313,
-      "name": "Stranger Things 4",
-      "overview": "Darkness returns to Hawkins just in time for spring break, igniting fresh terror, disturbing memories — and an ominous new threat.",
-      "poster_path": "/zvGTZYDCoMSMIBkXExxRxLYimqN.jpg",
+      "air_date": "2026-11-22",
+      "episode_count": 10,
+      "id": 469273,
+      "name": "Season 4",
+      "overview": "In Yellowjackets Season 4, rescue draws closer to the teens’ wilderness location, but the survivors’ long-awaited salvation threatens to expose their darkest secrets. In the present-day timeline, an old flame has a homecoming of her own, returning to town with a hidden agenda. Happy returns? Not in the Yellowjackets’ world.",
+      "poster_path": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
       "season_number": 4,
-      "vote_average": 8.5
-    },
-    {
-      "air_date": "2025-11-26",
-      "episode_count": 8,
-      "id": 402292,
-      "name": "Stranger Things 5",
-      "overview": "The fall of 1987. Hawkins is scarred by rifts. Vecna has vanished and the government has placed the town under military quarantine, forcing Eleven back into hiding. To end this nightmare, they'll need everyone together, one last time.",
-      "poster_path": "/5i5Fg549J27knMvhI5NRM2FT3Gn.jpg",
-      "season_number": 5,
-      "vote_average": 7.5
+      "vote_average": 9.3
     }
   ],
   "softcore": false,
@@ -163,10 +195,10 @@
       "name": "English"
     }
   ],
-  "status": "Ended",
-  "tagline": "It only gets stranger...",
+  "status": "Returning Series",
+  "tagline": "We hear the wilderness and it hears us.",
   "type": "Scripted",
-  "vote_average": 8.539,
-  "vote_count": 22204,
+  "vote_average": 7.424,
+  "vote_count": 1089,
   "media_type": "tv"
 }
