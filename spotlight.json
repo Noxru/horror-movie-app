@@ -1,204 +1,213 @@
 {
   "adult": false,
-  "backdrop_path": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-  "created_by": [
-    {
-      "id": 1378093,
-      "credit_id": "600e8b24d55c3d003d70bf3a",
-      "name": "Ashley Lyle",
-      "original_name": "Ashley Lyle",
-      "gender": 1,
-      "profile_path": null
-    },
-    {
-      "id": 1378092,
-      "credit_id": "600e8b28cb8028003f05aecb",
-      "name": "Bart Nickerson",
-      "original_name": "Bart Nickerson",
-      "gender": 2,
-      "profile_path": "/iXNgnuL8ZqTKuyCp1CFMBJoOdXc.jpg"
-    }
-  ],
+  "backdrop_path": "/dIO2lotjPIYPLcKM1cPxVc6Opy6.jpg",
+  "created_by": [],
   "episode_run_time": [],
-  "first_air_date": "2021-11-14",
+  "first_air_date": "1990-04-19",
   "genres": [
     {
-      "id": 18,
-      "name": "Drama"
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
     },
     {
       "id": 9648,
       "name": "Mystery"
     }
   ],
-  "homepage": "https://www.paramountplus.com/shows/yellowjackets/",
-  "id": 117488,
-  "in_production": true,
+  "homepage": "https://www.fujitv.co.jp/kimyo/",
+  "id": 71488,
+  "in_production": false,
   "languages": [
-    "en"
+    "ja"
   ],
-  "last_air_date": "2026-11-22",
+  "last_air_date": "2026-06-27",
   "last_episode_to_air": {
-    "id": 7705252,
-    "name": "Hivemind",
-    "overview": "Everyone comes home. Not everyone comes back. That's what the therapists are gonna tell you, anyway. Tonight, the team faces an inquisition sooner than they ever imagined.",
-    "vote_average": 8.6,
-    "vote_count": 8,
-    "air_date": "2026-11-22",
-    "episode_number": 1,
+    "id": 8123504,
+    "name": "Episode 590",
+    "overview": "",
+    "vote_average": 0,
+    "vote_count": 0,
+    "air_date": "2026-06-27",
+    "episode_number": 590,
     "episode_type": "standard",
     "production_code": "",
-    "runtime": 60,
-    "season_number": 4,
-    "show_id": 117488,
-    "still_path": "/tFTE0vdZ7A6bSwuXaqxo4rYMGvm.jpg"
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 71488,
+    "still_path": null
   },
-  "name": "Yellowjackets",
-  "next_episode_to_air": {
-    "id": 7951097,
-    "name": "Human Interest",
-    "overview": "Here we see that Natalie's return from walking in the spiderwebs isn't the salvation it once seemed, especially for Shauna. With new neighbors, a change in leadership, and the pressures of society all bearing down, you better light your candles.",
-    "vote_average": 10,
-    "vote_count": 1,
-    "air_date": "2026-11-29",
-    "episode_number": 2,
-    "episode_type": "standard",
-    "production_code": "",
-    "runtime": 60,
-    "season_number": 4,
-    "show_id": 117488,
-    "still_path": "/vaGyVn9uTp7A6f3xzMZZehU0KWN.jpg"
-  },
+  "name": "Tales of the Bizarre",
+  "next_episode_to_air": null,
   "networks": [
     {
-      "id": 67,
-      "logo_path": "/257LvQnSLHJAWf6rtJjJbxRkJhL.png",
-      "name": "Showtime",
-      "origin_country": "US"
-    },
-    {
-      "id": 6631,
-      "logo_path": "/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png",
-      "name": "Paramount+ with Showtime",
-      "origin_country": "US"
+      "id": 3110,
+      "logo_path": "/tjDkrfSswzDxx57bXnVwcx8QRUQ.png",
+      "name": "Fuji News Network",
+      "origin_country": "JP"
     }
   ],
-  "number_of_episodes": 39,
-  "number_of_seasons": 4,
+  "number_of_episodes": 768,
+  "number_of_seasons": 3,
   "origin_country": [
-    "US"
+    "JP"
   ],
-  "original_language": "en",
-  "original_name": "Yellowjackets",
-  "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-  "popularity": 73.7575,
-  "poster_path": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+  "original_language": "ja",
+  "original_name": "世にも奇妙な物語",
+  "overview": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
+  "popularity": 68.5135,
+  "poster_path": "/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg",
   "production_companies": [
     {
-      "id": 8147,
-      "logo_path": "/q6HOAdSNgCbeOqwoMVRc6REgbXF.png",
-      "name": "Entertainment One",
-      "origin_country": "CA"
+      "id": 3341,
+      "logo_path": "/dTG5dXE1kU2mpmL9BNnraffckLU.png",
+      "name": "Fuji Television Network",
+      "origin_country": "JP"
     },
     {
-      "id": 164567,
-      "logo_path": null,
-      "name": "Beer Christmas",
-      "origin_country": "US"
+      "id": 10366,
+      "logo_path": "/4mnpk4H6P1Kf54M1DvBgyf7bth5.png",
+      "name": "Kyodo Television",
+      "origin_country": "JP"
     },
     {
-      "id": 164568,
+      "id": 120231,
       "logo_path": null,
-      "name": "Lock Jaw",
+      "name": "KANOX",
+      "origin_country": "JP"
+    },
+    {
+      "id": 120232,
+      "logo_path": null,
+      "name": "PDS",
       "origin_country": ""
     },
     {
-      "id": 4343,
-      "logo_path": "/rXq1B1Hnkdnw6soz1zoGcslK3wb.png",
-      "name": "Showtime Networks",
-      "origin_country": "US"
+      "id": 44262,
+      "logo_path": null,
+      "name": "Central Arts",
+      "origin_country": "JP"
     },
     {
-      "id": 28523,
-      "logo_path": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
-      "name": "Lionsgate Television",
-      "origin_country": "US"
+      "id": 75364,
+      "logo_path": null,
+      "name": "Nikkatsu Studio",
+      "origin_country": "JP"
+    },
+    {
+      "id": 111757,
+      "logo_path": "/fi4iI0kFBPxPIWqXFlM47J7quZz.png",
+      "name": "Daiei TV-Film",
+      "origin_country": "JP"
+    },
+    {
+      "id": 882,
+      "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+      "name": "TOHO",
+      "origin_country": "JP"
+    },
+    {
+      "id": 75225,
+      "logo_path": null,
+      "name": "Office Two-One",
+      "origin_country": "JP"
+    },
+    {
+      "id": 73591,
+      "logo_path": "/1y1nlmPPWqFwGkTSoKMVvwjNzBr.png",
+      "name": "TELEPACK",
+      "origin_country": "JP"
+    },
+    {
+      "id": 120233,
+      "logo_path": null,
+      "name": "Sainokai",
+      "origin_country": ""
+    },
+    {
+      "id": 4766,
+      "logo_path": "/9t3tuuujb3g1YRaQSJKM5v21e1Q.png",
+      "name": "Kitty Films",
+      "origin_country": "JP"
+    },
+    {
+      "id": 70141,
+      "logo_path": null,
+      "name": "Newteles",
+      "origin_country": ""
+    },
+    {
+      "id": 106530,
+      "logo_path": "/xSwW5zUPbqb8MFA1I5GXMjaZR2S.png",
+      "name": "as birds",
+      "origin_country": "JP"
+    },
+    {
+      "id": 1780,
+      "logo_path": "/4Qzhr7FxVtaMwmsh7118G3yvOhO.png",
+      "name": "TFC",
+      "origin_country": "JP"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "CA",
-      "name": "Canada"
-    },
-    {
-      "iso_3166_1": "US",
-      "name": "United States"
+      "iso_3166_1": "JP",
+      "name": "Japan"
     }
   ],
   "seasons": [
     {
-      "air_date": "2022-07-19",
-      "episode_count": 12,
-      "id": 349382,
+      "air_date": "1990-10-04",
+      "episode_count": 84,
+      "id": 127018,
       "name": "Specials",
-      "overview": "The cast of Yellowjackets breaks down the episodes of season 2",
-      "poster_path": "/bDUEqyVi2xaSBf1CY8l6u3O3kVP.jpg",
+      "overview": "",
+      "poster_path": "/roFsSUuwd5NZtSjRWQnwRGFyMBL.jpg",
       "season_number": 0,
       "vote_average": 0
     },
     {
-      "air_date": "2021-11-14",
-      "episode_count": 10,
-      "id": 178264,
+      "air_date": "1990-04-19",
+      "episode_count": 590,
+      "id": 87885,
       "name": "Season 1",
-      "overview": "A thriving high school girls soccer squad is left stranded in the northern wilderness after a plane crash and descend into savage clans, where survival becomes even more important than the team.",
-      "poster_path": "/XtnjzjjFAnmTEiDk4xu7diCvMF.jpg",
+      "overview": "",
+      "poster_path": "/dSRbcYzQQ5y47pXd88RShrnm9qs.jpg",
       "season_number": 1,
-      "vote_average": 7.6
+      "vote_average": 0
     },
     {
-      "air_date": "2023-03-26",
-      "episode_count": 9,
-      "id": 304399,
+      "air_date": "1991-01-10",
+      "episode_count": 127,
+      "id": 126825,
       "name": "Season 2",
-      "overview": "The Yellowjackets barely made it through summer in the woods, but now as winter begins to bite, hunger and desperation threatens to turn into full-on psychosis. Meanwhile, twenty-five years later, each survivor must ask themselves—is the darkness coming for them, or is it coming from them?",
-      "poster_path": "/o4Ql7oU2W3U8RyeDoSREDdKvTlq.jpg",
+      "overview": "",
+      "poster_path": "/dUnUoPfzhAKam1nkS6WTB8Gxjv6.jpg",
       "season_number": 2,
-      "vote_average": 7.2
+      "vote_average": 0
     },
     {
-      "air_date": "2025-02-16",
-      "episode_count": 10,
-      "id": 429246,
+      "air_date": "1992-04-16",
+      "episode_count": 51,
+      "id": 190371,
       "name": "Season 3",
-      "overview": "In season three, as summer arrives, the Yellowjackets face a fragile victory—the brutal winter that nearly claimed them is finally behind them, but distrust in leadership and tension within the team jeopardize their chances of being rescued. In the present, long-buried secrets from their pasts begin to surface. As the women fight to keep their lives from unraveling, they must confront a chilling question: who are they really, and what dark truths are they hiding from each other and themselves?",
-      "poster_path": "/agBOgS5q1QxvaiM8TDzNTnq2EIs.jpg",
+      "overview": "",
+      "poster_path": "/tcmIQZLvvtdZudhSCwgubLEh3WU.jpg",
       "season_number": 3,
-      "vote_average": 7
-    },
-    {
-      "air_date": "2026-11-22",
-      "episode_count": 10,
-      "id": 469273,
-      "name": "Season 4",
-      "overview": "In Yellowjackets Season 4, rescue draws closer to the teens’ wilderness location, but the survivors’ long-awaited salvation threatens to expose their darkest secrets. In the present-day timeline, an old flame has a homecoming of her own, returning to town with a hidden agenda. Happy returns? Not in the Yellowjackets’ world.",
-      "poster_path": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-      "season_number": 4,
-      "vote_average": 9.3
+      "vote_average": 0
     }
   ],
   "softcore": false,
   "spoken_languages": [
     {
-      "english_name": "English",
-      "iso_639_1": "en",
-      "name": "English"
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
     }
   ],
-  "status": "Returning Series",
-  "tagline": "We hear the wilderness and it hears us.",
+  "status": "Ended",
+  "tagline": "",
   "type": "Scripted",
-  "vote_average": 7.424,
-  "vote_count": 1089,
+  "vote_average": 7.8,
+  "vote_count": 6,
   "media_type": "tv"
 }
