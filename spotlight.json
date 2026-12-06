@@ -1,86 +1,83 @@
 {
   "adult": false,
-  "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
-  "belongs_to_collection": {
-    "id": 530064,
-    "name": "The Shining Collection",
-    "poster_path": "/iic9YD6zyz2mWIoHVaFy34N0MxX.jpg",
-    "backdrop_path": "/8L2bt7OWxrVhZPrFPkyZW4rEXzq.jpg"
-  },
-  "budget": 19000000,
+  "backdrop_path": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+  "belongs_to_collection": null,
+  "budget": 5000000,
   "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10752,
+      "name": "War"
+    },
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 53,
-      "name": "Thriller"
+      "id": 36,
+      "name": "History"
     }
   ],
-  "homepage": "https://www.warnerbros.com/movies/shining",
-  "id": 694,
-  "imdb_id": "tt0081505",
+  "homepage": "",
+  "id": 25237,
+  "imdb_id": "tt0091251",
   "origin_country": [
-    "US"
+    "SU"
   ],
-  "original_language": "en",
-  "original_title": "The Shining",
-  "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-  "popularity": 22.1276,
-  "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+  "original_language": "ru",
+  "original_title": "Иди и смотри",
+  "overview": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
+  "popularity": 9.0841,
+  "poster_path": "/qNbMsKVzigERgJUbwf8pKyZogpb.jpg",
   "production_companies": [
     {
-      "id": 174,
-      "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
-      "name": "Warner Bros. Pictures",
-      "origin_country": "US"
+      "id": 12617,
+      "logo_path": "/9Wf5DFTvzxo0pSqDp8MQWW3d01.png",
+      "name": "Belarusfilm",
+      "origin_country": "SU"
     },
     {
-      "id": 11272,
-      "logo_path": null,
-      "name": "Peregrine",
-      "origin_country": "GB"
-    },
-    {
-      "id": 88,
-      "logo_path": null,
-      "name": "Hawk Films",
-      "origin_country": "GB"
-    },
-    {
-      "id": 734,
-      "logo_path": "/nJ9FtMXQZ0zoP8VEzxGJNvWPRZb.png",
-      "name": "The Producer Circle Co.",
-      "origin_country": "US"
+      "id": 344,
+      "logo_path": "/xenuUvcunUNpbaDOYGhWZERaym7.png",
+      "name": "Mosfilm",
+      "origin_country": "SU"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "GB",
-      "name": "United Kingdom"
-    },
-    {
-      "iso_3166_1": "US",
-      "name": "United States"
+      "iso_3166_1": "SU",
+      "name": "Soviet Union"
     }
   ],
-  "release_date": "1980-05-23",
-  "revenue": 50312025,
-  "runtime": 144,
+  "release_date": "1985-10-17",
+  "revenue": 20929648,
+  "runtime": 142,
   "softcore": false,
   "spoken_languages": [
     {
-      "english_name": "English",
-      "iso_639_1": "en",
-      "name": "English"
+      "english_name": "Belarusian",
+      "iso_639_1": "be",
+      "name": "Беларуская"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "Russian",
+      "iso_639_1": "ru",
+      "name": "русский"
     }
   ],
   "status": "Released",
-  "tagline": "A masterpiece of modern horror.",
-  "title": "The Shining",
+  "tagline": "The cruelest side of war.",
+  "title": "Come and See",
   "video": false,
-  "vote_average": 8.199,
-  "vote_count": 19790,
+  "vote_average": 8.191,
+  "vote_count": 2054,
   "media_type": "movie"
 }
