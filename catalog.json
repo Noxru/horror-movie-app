@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:08:41.692Z",
+  "generated_at": "2026-12-07T04:29:03.554Z",
   "sections": {
     "new": [
       {
@@ -22,7 +22,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Fantasy",
-        "rating": "6.7",
+        "rating": "6.6",
         "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
         "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
@@ -48,7 +48,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "8.2",
+        "rating": "8.1",
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
@@ -69,6 +69,19 @@
       },
       {
         "id": 7,
+        "tmdbId": 1381071,
+        "title": "Godzilla Minus Zero",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Sci-Fi / Horror",
+        "rating": "7.6",
+        "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 8,
         "tmdbId": 1496696,
         "title": "Breeder",
         "year": "2026",
@@ -81,33 +94,7 @@
         "section": "new"
       },
       {
-        "id": 8,
-        "tmdbId": 1381071,
-        "title": "Godzilla Minus Zero",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Sci-Fi / Horror",
-        "rating": "7.6",
-        "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hfknNV3aZAtr1GPo5Ih5U3G91BL.jpg') center/cover",
-        "section": "new"
-      },
-      {
         "id": 9,
-        "tmdbId": 1507696,
-        "title": "Apocalypse Z: New World",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Thriller / Horror",
-        "rating": "6.2",
-        "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-        "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 10,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -120,16 +107,29 @@
         "section": "new"
       },
       {
-        "id": 11,
-        "tmdbId": 1406492,
-        "title": "La venganza del Charro Negro",
+        "id": 10,
+        "tmdbId": 1507696,
+        "title": "Apocalypse Z: New World",
         "year": "2026",
         "type": "Movie",
-        "genre": "Fantasy / Horror",
-        "rating": "7.1",
-        "tagline": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
-        "detail": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tLshatfzePSxL77SddT64HUPjVG.jpg') center/cover",
+        "genre": "Thriller / Horror",
+        "rating": "6.2",
+        "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+        "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 11,
+        "tmdbId": 1291595,
+        "title": "Insidious: Out of the Further",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.6",
+        "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+        "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg') center/cover",
         "section": "new"
       }
     ],
@@ -167,7 +167,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "8.2",
+        "rating": "8.1",
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
@@ -196,24 +196,11 @@
         "rating": "7.6",
         "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
         "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hfknNV3aZAtr1GPo5Ih5U3G91BL.jpg') center/cover",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
         "section": "kills"
       },
       {
         "id": 17,
-        "tmdbId": 1507696,
-        "title": "Apocalypse Z: New World",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Thriller / Horror",
-        "rating": "6.2",
-        "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-        "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 18,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -223,6 +210,19 @@
         "tagline": "A strange doorway appears in the basement of a furniture showroom.",
         "detail": "A strange doorway appears in the basement of a furniture showroom.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 18,
+        "tmdbId": 1507696,
+        "title": "Apocalypse Z: New World",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Thriller / Horror",
+        "rating": "6.2",
+        "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+        "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -240,15 +240,15 @@
       },
       {
         "id": 20,
-        "tmdbId": 1514026,
-        "title": "Buddy",
-        "year": "2026",
+        "tmdbId": 348,
+        "title": "Alien",
+        "year": "1979",
         "type": "Movie",
-        "genre": "Horror / Fantasy",
-        "rating": "6.7",
-        "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-        "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
+        "genre": "Horror / Sci-Fi",
+        "rating": "8.2",
+        "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -372,19 +372,6 @@
       },
       {
         "id": 30,
-        "tmdbId": 117488,
-        "title": "Yellowjackets",
-        "year": "2021",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "7.4",
-        "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-        "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 31,
         "tmdbId": 21728,
         "title": "The Alfred Hitchcock Hour",
         "year": "1962",
@@ -394,6 +381,19 @@
         "tagline": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
         "detail": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6bnJU1YmobWBNokjLruUsZ6cykC.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 31,
+        "tmdbId": 117488,
+        "title": "Yellowjackets",
+        "year": "2021",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "7.4",
+        "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+        "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -465,19 +465,6 @@
       },
       {
         "id": 37,
-        "tmdbId": 37793,
-        "title": "Ghosts",
-        "year": "1997",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "8.1",
-        "tagline": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
-        "detail": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/aLMS2GWnJwkAADd8Dnl2dK1eg13.jpg') center/cover",
-        "section": "classics"
-      },
-      {
-        "id": 38,
         "tmdbId": 1091,
         "title": "The Thing",
         "year": "1982",
@@ -487,6 +474,19 @@
         "tagline": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
         "detail": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg') center/cover",
+        "section": "classics"
+      },
+      {
+        "id": 38,
+        "tmdbId": 37793,
+        "title": "Ghosts",
+        "year": "1997",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "8.1",
+        "tagline": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
+        "detail": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/aLMS2GWnJwkAADd8Dnl2dK1eg13.jpg') center/cover",
         "section": "classics"
       },
       {
@@ -551,7 +551,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Fantasy",
-      "rating": "6.7",
+      "rating": "6.6",
       "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
       "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
@@ -577,7 +577,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "8.2",
+      "rating": "8.1",
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
@@ -598,6 +598,19 @@
     },
     {
       "id": 7,
+      "tmdbId": 1381071,
+      "title": "Godzilla Minus Zero",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Sci-Fi / Horror",
+      "rating": "7.6",
+      "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 8,
       "tmdbId": 1496696,
       "title": "Breeder",
       "year": "2026",
@@ -610,33 +623,7 @@
       "section": "new"
     },
     {
-      "id": 8,
-      "tmdbId": 1381071,
-      "title": "Godzilla Minus Zero",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Sci-Fi / Horror",
-      "rating": "7.6",
-      "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hfknNV3aZAtr1GPo5Ih5U3G91BL.jpg') center/cover",
-      "section": "new"
-    },
-    {
       "id": 9,
-      "tmdbId": 1507696,
-      "title": "Apocalypse Z: New World",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Thriller / Horror",
-      "rating": "6.2",
-      "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 10,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -649,16 +636,29 @@
       "section": "new"
     },
     {
-      "id": 11,
-      "tmdbId": 1406492,
-      "title": "La venganza del Charro Negro",
+      "id": 10,
+      "tmdbId": 1507696,
+      "title": "Apocalypse Z: New World",
       "year": "2026",
       "type": "Movie",
-      "genre": "Fantasy / Horror",
-      "rating": "7.1",
-      "tagline": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
-      "detail": "After several years, the fearsome Charro Negro returns with a new purpose: to take revenge on Leo San Juan and collect a debt that has remained outstanding. To achieve this, he will free some of the supernatural creatures and legends that Leo has faced throughout his adventures, forcing him to reacquaint himself with his former enemies. But this time, the Black Charro has a much more personal goal: his brother, Nando.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tLshatfzePSxL77SddT64HUPjVG.jpg') center/cover",
+      "genre": "Thriller / Horror",
+      "rating": "6.2",
+      "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+      "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 11,
+      "tmdbId": 1291595,
+      "title": "Insidious: Out of the Further",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.6",
+      "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg') center/cover",
       "section": "new"
     },
     {
@@ -694,7 +694,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "8.2",
+      "rating": "8.1",
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
@@ -723,24 +723,11 @@
       "rating": "7.6",
       "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hfknNV3aZAtr1GPo5Ih5U3G91BL.jpg') center/cover",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
       "section": "kills"
     },
     {
       "id": 17,
-      "tmdbId": 1507696,
-      "title": "Apocalypse Z: New World",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Thriller / Horror",
-      "rating": "6.2",
-      "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 18,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -750,6 +737,19 @@
       "tagline": "A strange doorway appears in the basement of a furniture showroom.",
       "detail": "A strange doorway appears in the basement of a furniture showroom.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 18,
+      "tmdbId": 1507696,
+      "title": "Apocalypse Z: New World",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Thriller / Horror",
+      "rating": "6.2",
+      "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+      "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -767,15 +767,15 @@
     },
     {
       "id": 20,
-      "tmdbId": 1514026,
-      "title": "Buddy",
-      "year": "2026",
+      "tmdbId": 348,
+      "title": "Alien",
+      "year": "1979",
       "type": "Movie",
-      "genre": "Horror / Fantasy",
-      "rating": "6.7",
-      "tagline": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "detail": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg') center/cover",
+      "genre": "Horror / Sci-Fi",
+      "rating": "8.2",
+      "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+      "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -897,19 +897,6 @@
     },
     {
       "id": 30,
-      "tmdbId": 117488,
-      "title": "Yellowjackets",
-      "year": "2021",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "7.4",
-      "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-      "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 31,
       "tmdbId": 21728,
       "title": "The Alfred Hitchcock Hour",
       "year": "1962",
@@ -919,6 +906,19 @@
       "tagline": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
       "detail": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6bnJU1YmobWBNokjLruUsZ6cykC.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 31,
+      "tmdbId": 117488,
+      "title": "Yellowjackets",
+      "year": "2021",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "7.4",
+      "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -988,19 +988,6 @@
     },
     {
       "id": 37,
-      "tmdbId": 37793,
-      "title": "Ghosts",
-      "year": "1997",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "8.1",
-      "tagline": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
-      "detail": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/aLMS2GWnJwkAADd8Dnl2dK1eg13.jpg') center/cover",
-      "section": "classics"
-    },
-    {
-      "id": 38,
       "tmdbId": 1091,
       "title": "The Thing",
       "year": "1982",
@@ -1010,6 +997,19 @@
       "tagline": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
       "detail": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg') center/cover",
+      "section": "classics"
+    },
+    {
+      "id": 38,
+      "tmdbId": 37793,
+      "title": "Ghosts",
+      "year": "1997",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "8.1",
+      "tagline": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
+      "detail": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/aLMS2GWnJwkAADd8Dnl2dK1eg13.jpg') center/cover",
       "section": "classics"
     },
     {

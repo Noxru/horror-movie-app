@@ -1,83 +1,85 @@
 {
   "adult": false,
-  "backdrop_path": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-  "belongs_to_collection": null,
-  "budget": 5000000,
+  "backdrop_path": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "belongs_to_collection": {
+    "id": 8091,
+    "name": "Alien Collection",
+    "poster_path": "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg",
+    "backdrop_path": "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg"
+  },
+  "budget": 11000000,
   "genres": [
-    {
-      "id": 18,
-      "name": "Drama"
-    },
-    {
-      "id": 10752,
-      "name": "War"
-    },
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 36,
-      "name": "History"
+      "id": 878,
+      "name": "Science Fiction"
     }
   ],
-  "homepage": "",
-  "id": 25237,
-  "imdb_id": "tt0091251",
+  "homepage": "https://www.20thcenturystudios.com/movies/alien",
+  "id": 348,
+  "imdb_id": "tt0078748",
   "origin_country": [
-    "SU"
+    "US"
   ],
-  "original_language": "ru",
-  "original_title": "Иди и смотри",
-  "overview": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
-  "popularity": 9.0841,
-  "poster_path": "/qNbMsKVzigERgJUbwf8pKyZogpb.jpg",
+  "original_language": "en",
+  "original_title": "Alien",
+  "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+  "popularity": 29.8006,
+  "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
   "production_companies": [
     {
-      "id": 12617,
-      "logo_path": "/9Wf5DFTvzxo0pSqDp8MQWW3d01.png",
-      "name": "Belarusfilm",
-      "origin_country": "SU"
+      "id": 401,
+      "logo_path": "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
+      "name": "Brandywine Productions",
+      "origin_country": "US"
     },
     {
-      "id": 344,
-      "logo_path": "/xenuUvcunUNpbaDOYGhWZERaym7.png",
-      "name": "Mosfilm",
-      "origin_country": "SU"
+      "id": 276266,
+      "logo_path": null,
+      "name": "Twentieth Century-Fox Productions",
+      "origin_country": "GB"
+    },
+    {
+      "id": 276267,
+      "logo_path": null,
+      "name": "Ronald Shusett Productions",
+      "origin_country": "US"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "SU",
-      "name": "Soviet Union"
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
     }
   ],
-  "release_date": "1985-10-17",
-  "revenue": 20929648,
-  "runtime": 142,
+  "release_date": "1979-05-25",
+  "revenue": 104931801,
+  "runtime": 117,
   "softcore": false,
   "spoken_languages": [
     {
-      "english_name": "Belarusian",
-      "iso_639_1": "be",
-      "name": "Беларуская"
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
     },
     {
-      "english_name": "German",
-      "iso_639_1": "de",
-      "name": "Deutsch"
-    },
-    {
-      "english_name": "Russian",
-      "iso_639_1": "ru",
-      "name": "русский"
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
     }
   ],
   "status": "Released",
-  "tagline": "The cruelest side of war.",
-  "title": "Come and See",
+  "tagline": "In space no one can hear you scream.",
+  "title": "Alien",
   "video": false,
-  "vote_average": 8.191,
-  "vote_count": 2054,
+  "vote_average": 8.177,
+  "vote_count": 17261,
   "media_type": "movie"
 }
