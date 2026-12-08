@@ -1,51 +1,49 @@
 {
   "adult": false,
-  "backdrop_path": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "backdrop_path": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
   "belongs_to_collection": {
-    "id": 8091,
-    "name": "Alien Collection",
-    "poster_path": "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg",
-    "backdrop_path": "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg"
+    "id": 479888,
+    "name": "The Thing Collection",
+    "poster_path": "/vnfxRM89Qav5d0fMluIwx1hKadc.jpg",
+    "backdrop_path": "/lUPruOqjDhZrCKz9Ze2tCufPxHR.jpg"
   },
-  "budget": 11000000,
+  "budget": 15000000,
   "genres": [
     {
       "id": 27,
       "name": "Horror"
     },
     {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
       "id": 878,
       "name": "Science Fiction"
     }
   ],
-  "homepage": "https://www.20thcenturystudios.com/movies/alien",
-  "id": 348,
-  "imdb_id": "tt0078748",
+  "homepage": "http://www.theofficialjohncarpenter.com/the-thing/",
+  "id": 1091,
+  "imdb_id": "tt0084787",
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_title": "Alien",
-  "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-  "popularity": 29.8006,
-  "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+  "original_title": "The Thing",
+  "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+  "popularity": 18.6593,
+  "poster_path": "/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
   "production_companies": [
     {
-      "id": 401,
-      "logo_path": "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
-      "name": "Brandywine Productions",
+      "id": 33,
+      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name": "Universal Pictures",
       "origin_country": "US"
     },
     {
-      "id": 276266,
+      "id": 662,
       "logo_path": null,
-      "name": "Twentieth Century-Fox Productions",
-      "origin_country": "GB"
-    },
-    {
-      "id": 276267,
-      "logo_path": null,
-      "name": "Ronald Shusett Productions",
+      "name": "The Turman-Foster Company",
       "origin_country": "US"
     }
   ],
@@ -53,15 +51,11 @@
     {
       "iso_3166_1": "US",
       "name": "United States"
-    },
-    {
-      "iso_3166_1": "GB",
-      "name": "United Kingdom"
     }
   ],
-  "release_date": "1979-05-25",
-  "revenue": 104931801,
-  "runtime": 117,
+  "release_date": "1982-06-25",
+  "revenue": 19629760,
+  "runtime": 109,
   "softcore": false,
   "spoken_languages": [
     {
@@ -70,16 +64,16 @@
       "name": "English"
     },
     {
-      "english_name": "Spanish",
-      "iso_639_1": "es",
-      "name": "Español"
+      "english_name": "Norwegian",
+      "iso_639_1": "no",
+      "name": "Norsk"
     }
   ],
   "status": "Released",
-  "tagline": "In space no one can hear you scream.",
-  "title": "Alien",
+  "tagline": "Anytime. Anywhere. Anyone.",
+  "title": "The Thing",
   "video": false,
-  "vote_average": 8.177,
-  "vote_count": 17261,
+  "vote_average": 8.078,
+  "vote_count": 8529,
   "media_type": "movie"
 }
