@@ -1,49 +1,34 @@
 {
   "adult": false,
-  "backdrop_path": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
-  "belongs_to_collection": {
-    "id": 479888,
-    "name": "The Thing Collection",
-    "poster_path": "/vnfxRM89Qav5d0fMluIwx1hKadc.jpg",
-    "backdrop_path": "/lUPruOqjDhZrCKz9Ze2tCufPxHR.jpg"
-  },
-  "budget": 15000000,
+  "backdrop_path": "/mYi8ZYtHaoEBSJU8pbOAjfATUtF.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
   "genres": [
+    {
+      "id": 10402,
+      "name": "Music"
+    },
     {
       "id": 27,
       "name": "Horror"
-    },
-    {
-      "id": 9648,
-      "name": "Mystery"
-    },
-    {
-      "id": 878,
-      "name": "Science Fiction"
     }
   ],
-  "homepage": "http://www.theofficialjohncarpenter.com/the-thing/",
-  "id": 1091,
-  "imdb_id": "tt0084787",
+  "homepage": "https://www.michaeljackson.com/video/ghost-video/",
+  "id": 37793,
+  "imdb_id": "tt0119194",
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_title": "The Thing",
-  "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
-  "popularity": 18.6593,
-  "poster_path": "/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+  "original_title": "Ghosts",
+  "overview": "In the town of Normal Valley, an eccentric magician named Maestro entertains the local children every day in his spooky mansion. One stormy night, the town's mayor leads a group of angry citizens to the mansion in an attempt to run Maestro out of town.",
+  "popularity": 2.1651,
+  "poster_path": "/aLMS2GWnJwkAADd8Dnl2dK1eg13.jpg",
   "production_companies": [
     {
-      "id": 33,
-      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
-      "name": "Universal Pictures",
-      "origin_country": "US"
-    },
-    {
-      "id": 662,
-      "logo_path": null,
-      "name": "The Turman-Foster Company",
+      "id": 19222,
+      "logo_path": "/aQrYO4ziZbm24huYBahFKG4TfrJ.png",
+      "name": "Optimum Productions",
       "origin_country": "US"
     }
   ],
@@ -53,27 +38,22 @@
       "name": "United States"
     }
   ],
-  "release_date": "1982-06-25",
-  "revenue": 19629760,
-  "runtime": 109,
+  "release_date": "1997-09-04",
+  "revenue": 0,
+  "runtime": 39,
   "softcore": false,
   "spoken_languages": [
     {
       "english_name": "English",
       "iso_639_1": "en",
       "name": "English"
-    },
-    {
-      "english_name": "Norwegian",
-      "iso_639_1": "no",
-      "name": "Norsk"
     }
   ],
   "status": "Released",
-  "tagline": "Anytime. Anywhere. Anyone.",
-  "title": "The Thing",
+  "tagline": "Are you scared yet?",
+  "title": "Ghosts",
   "video": false,
-  "vote_average": 8.078,
-  "vote_count": 8529,
+  "vote_average": 8.1,
+  "vote_count": 307,
   "media_type": "movie"
 }
