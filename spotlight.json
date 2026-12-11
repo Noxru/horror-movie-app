@@ -1,9 +1,13 @@
 {
   "adult": false,
-  "backdrop_path": "/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
+  "backdrop_path": "/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
   "belongs_to_collection": null,
-  "budget": 18000,
+  "budget": 0,
   "genres": [
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
     {
       "id": 18,
       "name": "Drama"
@@ -11,33 +15,31 @@
     {
       "id": 27,
       "name": "Horror"
-    },
-    {
-      "id": 53,
-      "name": "Thriller"
-    },
-    {
-      "id": 80,
-      "name": "Crime"
     }
   ],
   "homepage": "",
-  "id": 234,
-  "imdb_id": "tt0010323",
+  "id": 10728,
+  "imdb_id": "tt0016847",
   "origin_country": [
     "DE"
   ],
   "original_language": "de",
-  "original_title": "Das Cabinet des Dr. Caligari",
-  "overview": "Francis, a young man, recalls in his memory the horrible experiences he and his fiancée Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep.",
-  "popularity": 4.7097,
-  "poster_path": "/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg",
+  "original_title": "Faust - Eine deutsche Volkssage",
+  "overview": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
+  "popularity": 2.5888,
+  "poster_path": "/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg",
   "production_companies": [
     {
-      "id": 55,
-      "logo_path": null,
-      "name": "Decla Film Gesellschaft Holz & Co.",
+      "id": 12372,
+      "logo_path": "/lcQScIQXHQXuLMLFQt0loJl5gWJ.png",
+      "name": "UFA",
       "origin_country": "DE"
+    },
+    {
+      "id": 21,
+      "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+      "name": "Metro-Goldwyn-Mayer",
+      "origin_country": "US"
     }
   ],
   "production_countries": [
@@ -46,9 +48,9 @@
       "name": "Germany"
     }
   ],
-  "release_date": "1920-02-27",
-  "revenue": 8811,
-  "runtime": 76,
+  "release_date": "1926-10-14",
+  "revenue": 0,
+  "runtime": 106,
   "softcore": false,
   "spoken_languages": [
     {
@@ -58,10 +60,10 @@
     }
   ],
   "status": "Released",
-  "tagline": "You must become Caligari!",
-  "title": "The Cabinet of Dr. Caligari",
+  "tagline": "The Voice of the Tempter.",
+  "title": "Faust",
   "video": false,
-  "vote_average": 7.927,
-  "vote_count": 1869,
+  "vote_average": 7.9,
+  "vote_count": 433,
   "media_type": "movie"
 }

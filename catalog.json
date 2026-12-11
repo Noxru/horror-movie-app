@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:58:49.260Z",
+  "generated_at": "2026-12-11T04:49:48.794Z",
   "sections": {
     "new": [
       {
@@ -22,7 +22,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Fantasy",
-        "rating": "6.7",
+        "rating": "6.5",
         "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
         "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
@@ -56,19 +56,6 @@
       },
       {
         "id": 6,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 7,
         "tmdbId": 1381071,
         "title": "Godzilla Minus Zero",
         "year": "2026",
@@ -81,16 +68,29 @@
         "section": "new"
       },
       {
+        "id": 7,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+        "section": "new"
+      },
+      {
         "id": 8,
         "tmdbId": 1496696,
         "title": "Breeder",
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "7.0",
+        "rating": "7.1",
         "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg') center/cover",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
         "section": "new"
       },
       {
@@ -175,19 +175,6 @@
       },
       {
         "id": 15,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 16,
         "tmdbId": 1381071,
         "title": "Godzilla Minus Zero",
         "year": "2026",
@@ -200,13 +187,26 @@
         "section": "kills"
       },
       {
+        "id": 16,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+        "section": "kills"
+      },
+      {
         "id": 17,
         "tmdbId": 1496696,
         "title": "Breeder",
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "7.0",
+        "rating": "7.1",
         "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
@@ -253,15 +253,15 @@
       },
       {
         "id": 21,
-        "tmdbId": 1507696,
-        "title": "Apocalypse Z: New World",
-        "year": "2026",
+        "tmdbId": 1233413,
+        "title": "Sinners",
+        "year": "2025",
         "type": "Movie",
-        "genre": "Thriller / Horror",
-        "rating": "6.2",
-        "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-        "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
+        "genre": "Horror / Thriller",
+        "rating": "7.5",
+        "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
         "section": "kills"
       }
     ],
@@ -320,6 +320,19 @@
       },
       {
         "id": 26,
+        "tmdbId": 330613,
+        "title": "The Rules",
+        "year": "2026",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "9.0",
+        "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+        "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 27,
         "tmdbId": 124364,
         "title": "FROM",
         "year": "2022",
@@ -332,7 +345,7 @@
         "section": "tv"
       },
       {
-        "id": 27,
+        "id": 28,
         "tmdbId": 42009,
         "title": "Black Mirror",
         "year": "2011",
@@ -342,19 +355,6 @@
         "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
         "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 28,
-        "tmdbId": 330613,
-        "title": "The Rules",
-        "year": "2026",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "9.0",
-        "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-        "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
         "section": "tv"
       },
       {
@@ -551,7 +551,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Fantasy",
-      "rating": "6.7",
+      "rating": "6.5",
       "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
       "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
@@ -585,19 +585,6 @@
     },
     {
       "id": 6,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 7,
       "tmdbId": 1381071,
       "title": "Godzilla Minus Zero",
       "year": "2026",
@@ -610,16 +597,29 @@
       "section": "new"
     },
     {
+      "id": 7,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+      "section": "new"
+    },
+    {
       "id": 8,
       "tmdbId": 1496696,
       "title": "Breeder",
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "7.0",
+      "rating": "7.1",
       "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg') center/cover",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
       "section": "new"
     },
     {
@@ -702,19 +702,6 @@
     },
     {
       "id": 15,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 16,
       "tmdbId": 1381071,
       "title": "Godzilla Minus Zero",
       "year": "2026",
@@ -727,13 +714,26 @@
       "section": "kills"
     },
     {
+      "id": 16,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+      "section": "kills"
+    },
+    {
       "id": 17,
       "tmdbId": 1496696,
       "title": "Breeder",
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "7.0",
+      "rating": "7.1",
       "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
@@ -780,15 +780,15 @@
     },
     {
       "id": 21,
-      "tmdbId": 1507696,
-      "title": "Apocalypse Z: New World",
-      "year": "2026",
+      "tmdbId": 1233413,
+      "title": "Sinners",
+      "year": "2025",
       "type": "Movie",
-      "genre": "Thriller / Horror",
-      "rating": "6.2",
-      "tagline": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "detail": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg') center/cover",
+      "genre": "Horror / Thriller",
+      "rating": "7.5",
+      "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -845,6 +845,19 @@
     },
     {
       "id": 26,
+      "tmdbId": 330613,
+      "title": "The Rules",
+      "year": "2026",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "9.0",
+      "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+      "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 27,
       "tmdbId": 124364,
       "title": "FROM",
       "year": "2022",
@@ -857,7 +870,7 @@
       "section": "tv"
     },
     {
-      "id": 27,
+      "id": 28,
       "tmdbId": 42009,
       "title": "Black Mirror",
       "year": "2011",
@@ -867,19 +880,6 @@
       "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
       "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 28,
-      "tmdbId": 330613,
-      "title": "The Rules",
-      "year": "2026",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "9.0",
-      "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-      "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
       "section": "tv"
     },
     {
