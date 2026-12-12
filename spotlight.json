@@ -1,69 +1,59 @@
 {
   "adult": false,
-  "backdrop_path": "/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+  "backdrop_path": "/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
   "belongs_to_collection": null,
-  "budget": 0,
+  "budget": 980000,
   "genres": [
-    {
-      "id": 14,
-      "name": "Fantasy"
-    },
-    {
-      "id": 18,
-      "name": "Drama"
-    },
     {
       "id": 27,
       "name": "Horror"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
     }
   ],
   "homepage": "",
-  "id": 10728,
-  "imdb_id": "tt0016847",
+  "id": 10242,
+  "imdb_id": "tt0056687",
   "origin_country": [
-    "DE"
+    "US"
   ],
-  "original_language": "de",
-  "original_title": "Faust - Eine deutsche Volkssage",
-  "overview": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
-  "popularity": 2.5888,
-  "poster_path": "/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg",
+  "original_language": "en",
+  "original_title": "What Ever Happened to Baby Jane?",
+  "overview": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
+  "popularity": 5.1014,
+  "poster_path": "/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg",
   "production_companies": [
     {
-      "id": 12372,
-      "logo_path": "/lcQScIQXHQXuLMLFQt0loJl5gWJ.png",
-      "name": "UFA",
-      "origin_country": "DE"
-    },
-    {
-      "id": 21,
-      "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
-      "name": "Metro-Goldwyn-Mayer",
+      "id": 19754,
+      "logo_path": null,
+      "name": "The Associates & Aldrich Company",
       "origin_country": "US"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "DE",
-      "name": "Germany"
+      "iso_3166_1": "US",
+      "name": "United States"
     }
   ],
-  "release_date": "1926-10-14",
+  "release_date": "1962-10-31",
   "revenue": 0,
-  "runtime": 106,
+  "runtime": 134,
   "softcore": false,
   "spoken_languages": [
     {
-      "english_name": "No Language",
-      "iso_639_1": "xx",
-      "name": "No Language"
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
     }
   ],
   "status": "Released",
-  "tagline": "The Voice of the Tempter.",
-  "title": "Faust",
+  "tagline": "Sister, sister, oh so fair, why is there blood all over your hair?",
+  "title": "What Ever Happened to Baby Jane?",
   "video": false,
-  "vote_average": 7.9,
-  "vote_count": 433,
+  "vote_average": 7.893,
+  "vote_count": 1229,
   "media_type": "movie"
 }
