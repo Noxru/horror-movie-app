@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:00:34.281Z",
+  "generated_at": "2026-12-14T04:58:44.774Z",
   "sections": {
     "new": [
       {
@@ -17,19 +17,6 @@
       },
       {
         "id": 3,
-        "tmdbId": 1741617,
-        "title": "Hansel & Gretel's Halloween",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Fantasy",
-        "rating": "6.8",
-        "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-        "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 4,
         "tmdbId": 1423191,
         "title": "Resident Evil",
         "year": "2026",
@@ -39,6 +26,19 @@
         "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 4,
+        "tmdbId": 1741617,
+        "title": "Hansel & Gretel's Halloween",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Fantasy",
+        "rating": "6.8",
+        "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+        "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
         "section": "new"
       },
       {
@@ -69,6 +69,19 @@
       },
       {
         "id": 7,
+        "tmdbId": 1480276,
+        "title": "Inherit",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "6.0",
+        "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 8,
         "tmdbId": 1400837,
         "title": "Other Mommy",
         "year": "2026",
@@ -81,7 +94,7 @@
         "section": "new"
       },
       {
-        "id": 8,
+        "id": 9,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -94,7 +107,7 @@
         "section": "new"
       },
       {
-        "id": 9,
+        "id": 10,
         "tmdbId": 1496696,
         "title": "Breeder",
         "year": "2026",
@@ -104,19 +117,6 @@
         "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 10,
-        "tmdbId": 1480276,
-        "title": "Inherit",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "6.0",
-        "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
         "section": "new"
       },
       {
@@ -214,6 +214,19 @@
       },
       {
         "id": 18,
+        "tmdbId": 760104,
+        "title": "X",
+        "year": "2022",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.7",
+        "tagline": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
+        "detail": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/lopZSVtXzhFY603E9OqF7O1YKsh.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 19,
         "tmdbId": 348,
         "title": "Alien",
         "year": "1979",
@@ -226,7 +239,7 @@
         "section": "kills"
       },
       {
-        "id": 19,
+        "id": 20,
         "tmdbId": 1496696,
         "title": "Breeder",
         "year": "2026",
@@ -236,19 +249,6 @@
         "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 20,
-        "tmdbId": 760104,
-        "title": "X",
-        "year": "2022",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.7",
-        "tagline": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
-        "detail": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/lopZSVtXzhFY603E9OqF7O1YKsh.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -312,7 +312,7 @@
         "year": "2026",
         "type": "TV",
         "genre": "Mystery",
-        "rating": "9.0",
+        "rating": "8.9",
         "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
         "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
@@ -546,19 +546,6 @@
     },
     {
       "id": 3,
-      "tmdbId": 1741617,
-      "title": "Hansel & Gretel's Halloween",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Fantasy",
-      "rating": "6.8",
-      "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 4,
       "tmdbId": 1423191,
       "title": "Resident Evil",
       "year": "2026",
@@ -568,6 +555,19 @@
       "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 4,
+      "tmdbId": 1741617,
+      "title": "Hansel & Gretel's Halloween",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Fantasy",
+      "rating": "6.8",
+      "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
       "section": "new"
     },
     {
@@ -598,6 +598,19 @@
     },
     {
       "id": 7,
+      "tmdbId": 1480276,
+      "title": "Inherit",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "6.0",
+      "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 8,
       "tmdbId": 1400837,
       "title": "Other Mommy",
       "year": "2026",
@@ -610,7 +623,7 @@
       "section": "new"
     },
     {
-      "id": 8,
+      "id": 9,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -623,7 +636,7 @@
       "section": "new"
     },
     {
-      "id": 9,
+      "id": 10,
       "tmdbId": 1496696,
       "title": "Breeder",
       "year": "2026",
@@ -633,19 +646,6 @@
       "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 10,
-      "tmdbId": 1480276,
-      "title": "Inherit",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "6.0",
-      "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
       "section": "new"
     },
     {
@@ -741,6 +741,19 @@
     },
     {
       "id": 18,
+      "tmdbId": 760104,
+      "title": "X",
+      "year": "2022",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.7",
+      "tagline": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
+      "detail": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/lopZSVtXzhFY603E9OqF7O1YKsh.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 19,
       "tmdbId": 348,
       "title": "Alien",
       "year": "1979",
@@ -753,7 +766,7 @@
       "section": "kills"
     },
     {
-      "id": 19,
+      "id": 20,
       "tmdbId": 1496696,
       "title": "Breeder",
       "year": "2026",
@@ -763,19 +776,6 @@
       "tagline": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "detail": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 20,
-      "tmdbId": 760104,
-      "title": "X",
-      "year": "2022",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.7",
-      "tagline": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
-      "detail": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/lopZSVtXzhFY603E9OqF7O1YKsh.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -837,7 +837,7 @@
       "year": "2026",
       "type": "TV",
       "genre": "Mystery",
-      "rating": "9.0",
+      "rating": "8.9",
       "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
       "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
