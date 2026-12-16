@@ -1,8 +1,13 @@
 {
   "adult": false,
-  "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-  "belongs_to_collection": null,
-  "budget": 750000,
+  "backdrop_path": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+  "belongs_to_collection": {
+    "id": 1820412,
+    "name": "Inherit Collection",
+    "poster_path": null,
+    "backdrop_path": null
+  },
+  "budget": 0,
   "genres": [
     {
       "id": 27,
@@ -11,71 +16,59 @@
     {
       "id": 53,
       "name": "Thriller"
+    },
+    {
+      "id": 9648,
+      "name": "Mystery"
     }
   ],
-  "homepage": "http://www.focusfeatures.com/obsession",
-  "id": 1339713,
-  "imdb_id": "tt37287335",
+  "homepage": "https://mubi.com/en/us/films/inherit",
+  "id": 1480276,
+  "imdb_id": "tt36948856",
   "origin_country": [
-    "US"
+    "TH"
   ],
-  "original_language": "en",
-  "original_title": "Obsession",
-  "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-  "popularity": 58.9424,
-  "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+  "original_language": "th",
+  "original_title": "คุณยายวรนาฏ",
+  "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+  "popularity": 50.8673,
+  "poster_path": "/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
   "production_companies": [
     {
-      "id": 155758,
-      "logo_path": "/iZi0zd9ijrcWR9zlEUUthG8d600.png",
-      "name": "Tea Shop Productions",
-      "origin_country": "GB"
+      "id": 93758,
+      "logo_path": "/g5TvAwkWnZyoZtVTpGo9eQT2EQ1.png",
+      "name": "GDH 559",
+      "origin_country": "TH"
     },
     {
-      "id": 273145,
+      "id": 283140,
       "logo_path": null,
-      "name": "Under the Shell",
-      "origin_country": "US"
-    },
-    {
-      "id": 154063,
-      "logo_path": "/r4anaxYa8OL5KaUbU35VkrIe88L.png",
-      "name": "Capstone Pictures",
-      "origin_country": "US"
-    },
-    {
-      "id": 3172,
-      "logo_path": "/rzKluDcRkIwHZK2pHsiT667A2Kw.png",
-      "name": "Blumhouse Productions",
-      "origin_country": "US"
+      "name": "TOFU Films",
+      "origin_country": "TH"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "US",
-      "name": "United States"
-    },
-    {
-      "iso_3166_1": "GB",
-      "name": "United Kingdom"
+      "iso_3166_1": "TH",
+      "name": "Thailand"
     }
   ],
-  "release_date": "2026-05-13",
-  "revenue": 524630039,
-  "runtime": 109,
+  "release_date": "2026-11-19",
+  "revenue": 0,
+  "runtime": 128,
   "softcore": false,
   "spoken_languages": [
     {
-      "english_name": "English",
-      "iso_639_1": "en",
-      "name": "English"
+      "english_name": "Thai",
+      "iso_639_1": "th",
+      "name": "ไทย"
     }
   ],
   "status": "Released",
-  "tagline": "Be careful who you wish for…",
-  "title": "Obsession",
+  "tagline": "I've chosen you.",
+  "title": "Inherit",
   "video": false,
-  "vote_average": 8.143,
-  "vote_count": 6998,
+  "vote_average": 6,
+  "vote_count": 2,
   "media_type": "movie"
 }
