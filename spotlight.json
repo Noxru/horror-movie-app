@@ -1,74 +1,85 @@
 {
   "adult": false,
-  "backdrop_path": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+  "backdrop_path": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
   "belongs_to_collection": {
-    "id": 1820412,
-    "name": "Inherit Collection",
-    "poster_path": null,
-    "backdrop_path": null
+    "id": 1474814,
+    "name": "Godzilla Minus Collection",
+    "poster_path": "/gbo6zavrKwKVcxpV8GKolN8WA4T.jpg",
+    "backdrop_path": "/mTfkjYslpoCm6BC9RlIYgedNwcE.jpg"
   },
-  "budget": 0,
+  "budget": 15000000,
   "genres": [
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 53,
-      "name": "Thriller"
-    },
-    {
-      "id": 9648,
-      "name": "Mystery"
+      "id": 28,
+      "name": "Action"
     }
   ],
-  "homepage": "https://mubi.com/en/us/films/inherit",
-  "id": 1480276,
-  "imdb_id": "tt36948856",
+  "homepage": "https://godzilla.com/pages/godzilla-minus-zero",
+  "id": 1381071,
+  "imdb_id": "tt34384661",
   "origin_country": [
-    "TH"
+    "JP"
   ],
-  "original_language": "th",
-  "original_title": "คุณยายวรนาฏ",
-  "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-  "popularity": 50.8673,
-  "poster_path": "/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
+  "original_language": "ja",
+  "original_title": "ゴジラ-0.0",
+  "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+  "popularity": 45.6195,
+  "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
   "production_companies": [
     {
-      "id": 93758,
-      "logo_path": "/g5TvAwkWnZyoZtVTpGo9eQT2EQ1.png",
-      "name": "GDH 559",
-      "origin_country": "TH"
+      "id": 882,
+      "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+      "name": "TOHO",
+      "origin_country": "JP"
     },
     {
-      "id": 283140,
-      "logo_path": null,
-      "name": "TOFU Films",
-      "origin_country": "TH"
+      "id": 12386,
+      "logo_path": "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
+      "name": "Robot Communications",
+      "origin_country": "JP"
+    },
+    {
+      "id": 182161,
+      "logo_path": "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
+      "name": "TOHO Studios",
+      "origin_country": "JP"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "TH",
-      "name": "Thailand"
+      "iso_3166_1": "JP",
+      "name": "Japan"
     }
   ],
-  "release_date": "2026-11-19",
-  "revenue": 0,
-  "runtime": 128,
+  "release_date": "2026-11-03",
+  "revenue": 125400000,
+  "runtime": 135,
   "softcore": false,
   "spoken_languages": [
     {
-      "english_name": "Thai",
-      "iso_639_1": "th",
-      "name": "ไทย"
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
     }
   ],
   "status": "Released",
-  "tagline": "I've chosen you.",
-  "title": "Inherit",
+  "tagline": "There is no third time. Everything ends here.",
+  "title": "Godzilla Minus Zero",
   "video": false,
-  "vote_average": 6,
-  "vote_count": 2,
+  "vote_average": 7.629,
+  "vote_count": 371,
   "media_type": "movie"
 }
