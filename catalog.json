@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:48:51.571Z",
+  "generated_at": "2026-12-18T09:35:35.067Z",
   "sections": {
     "new": [
       {
@@ -30,19 +30,6 @@
       },
       {
         "id": 4,
-        "tmdbId": 1339713,
-        "title": "Obsession",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "8.1",
-        "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-        "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 5,
         "tmdbId": 1480276,
         "title": "Inherit",
         "year": "2026",
@@ -52,6 +39,19 @@
         "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
         "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 5,
+        "tmdbId": 1339713,
+        "title": "Obsession",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "8.1",
+        "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
         "section": "new"
       },
       {
@@ -87,7 +87,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "6.7",
+        "rating": "6.4",
         "tagline": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
         "detail": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg') center/cover",
@@ -227,19 +227,6 @@
       },
       {
         "id": 19,
-        "tmdbId": 348,
-        "title": "Alien",
-        "year": "1979",
-        "type": "Movie",
-        "genre": "Horror / Sci-Fi",
-        "rating": "8.2",
-        "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-        "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 20,
         "tmdbId": 1233413,
         "title": "Sinners",
         "year": "2025",
@@ -249,6 +236,19 @@
         "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
         "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 20,
+        "tmdbId": 348,
+        "title": "Alien",
+        "year": "1979",
+        "type": "Movie",
+        "genre": "Horror / Sci-Fi",
+        "rating": "8.2",
+        "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -320,19 +320,6 @@
       },
       {
         "id": 26,
-        "tmdbId": 1402,
-        "title": "The Walking Dead",
-        "year": "2010",
-        "type": "TV",
-        "genre": "Horror",
-        "rating": "8.1",
-        "tagline": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-        "detail": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 27,
         "tmdbId": 66732,
         "title": "Stranger Things",
         "year": "2016",
@@ -342,6 +329,19 @@
         "tagline": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
         "detail": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 27,
+        "tmdbId": 1402,
+        "title": "The Walking Dead",
+        "year": "2010",
+        "type": "TV",
+        "genre": "Horror",
+        "rating": "8.1",
+        "tagline": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+        "detail": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg') center/cover",
         "section": "tv"
       },
       {
@@ -359,19 +359,6 @@
       },
       {
         "id": 29,
-        "tmdbId": 42009,
-        "title": "Black Mirror",
-        "year": "2011",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.3",
-        "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-        "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 30,
         "tmdbId": 71488,
         "title": "Tales of the Bizarre",
         "year": "1990",
@@ -384,16 +371,29 @@
         "section": "tv"
       },
       {
-        "id": 31,
-        "tmdbId": 62286,
-        "title": "Fear the Walking Dead",
-        "year": "2015",
+        "id": 30,
+        "tmdbId": 42009,
+        "title": "Black Mirror",
+        "year": "2011",
         "type": "TV",
-        "genre": "Horror",
-        "rating": "7.6",
-        "tagline": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
-        "detail": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/eKt4ELpQZUKGZCKIDobEbwHwk3I.jpg') center/cover",
+        "genre": "Mystery",
+        "rating": "8.3",
+        "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+        "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 31,
+        "tmdbId": 21728,
+        "title": "The Alfred Hitchcock Hour",
+        "year": "1962",
+        "type": "TV",
+        "genre": "Crime / Mystery",
+        "rating": "7.9",
+        "tagline": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
+        "detail": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6bnJU1YmobWBNokjLruUsZ6cykC.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -559,19 +559,6 @@
     },
     {
       "id": 4,
-      "tmdbId": 1339713,
-      "title": "Obsession",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "8.1",
-      "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 5,
       "tmdbId": 1480276,
       "title": "Inherit",
       "year": "2026",
@@ -581,6 +568,19 @@
       "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
       "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 5,
+      "tmdbId": 1339713,
+      "title": "Obsession",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "8.1",
+      "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
       "section": "new"
     },
     {
@@ -616,7 +616,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "6.7",
+      "rating": "6.4",
       "tagline": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "detail": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg') center/cover",
@@ -754,19 +754,6 @@
     },
     {
       "id": 19,
-      "tmdbId": 348,
-      "title": "Alien",
-      "year": "1979",
-      "type": "Movie",
-      "genre": "Horror / Sci-Fi",
-      "rating": "8.2",
-      "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-      "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 20,
       "tmdbId": 1233413,
       "title": "Sinners",
       "year": "2025",
@@ -776,6 +763,19 @@
       "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
       "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 20,
+      "tmdbId": 348,
+      "title": "Alien",
+      "year": "1979",
+      "type": "Movie",
+      "genre": "Horror / Sci-Fi",
+      "rating": "8.2",
+      "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+      "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -845,19 +845,6 @@
     },
     {
       "id": 26,
-      "tmdbId": 1402,
-      "title": "The Walking Dead",
-      "year": "2010",
-      "type": "TV",
-      "genre": "Horror",
-      "rating": "8.1",
-      "tagline": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-      "detail": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 27,
       "tmdbId": 66732,
       "title": "Stranger Things",
       "year": "2016",
@@ -867,6 +854,19 @@
       "tagline": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
       "detail": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 27,
+      "tmdbId": 1402,
+      "title": "The Walking Dead",
+      "year": "2010",
+      "type": "TV",
+      "genre": "Horror",
+      "rating": "8.1",
+      "tagline": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+      "detail": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -884,19 +884,6 @@
     },
     {
       "id": 29,
-      "tmdbId": 42009,
-      "title": "Black Mirror",
-      "year": "2011",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.3",
-      "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-      "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 30,
       "tmdbId": 71488,
       "title": "Tales of the Bizarre",
       "year": "1990",
@@ -909,16 +896,29 @@
       "section": "tv"
     },
     {
-      "id": 31,
-      "tmdbId": 62286,
-      "title": "Fear the Walking Dead",
-      "year": "2015",
+      "id": 30,
+      "tmdbId": 42009,
+      "title": "Black Mirror",
+      "year": "2011",
       "type": "TV",
-      "genre": "Horror",
-      "rating": "7.6",
-      "tagline": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
-      "detail": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/eKt4ELpQZUKGZCKIDobEbwHwk3I.jpg') center/cover",
+      "genre": "Mystery",
+      "rating": "8.3",
+      "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+      "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 31,
+      "tmdbId": 21728,
+      "title": "The Alfred Hitchcock Hour",
+      "year": "1962",
+      "type": "TV",
+      "genre": "Crime / Mystery",
+      "rating": "7.9",
+      "tagline": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
+      "detail": "A continuation of the anthology series “Alfred Hitchcock Presents”, hosted by the master of suspense and featuring thrillers and mysteries.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6bnJU1YmobWBNokjLruUsZ6cykC.jpg') center/cover",
       "section": "tv"
     },
     {

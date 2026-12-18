@@ -1,74 +1,43 @@
 {
   "adult": false,
-  "backdrop_path": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-  "belongs_to_collection": {
-    "id": 1474814,
-    "name": "Godzilla Minus Collection",
-    "poster_path": "/gbo6zavrKwKVcxpV8GKolN8WA4T.jpg",
-    "backdrop_path": "/mTfkjYslpoCm6BC9RlIYgedNwcE.jpg"
-  },
-  "budget": 15000000,
+  "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
   "genres": [
-    {
-      "id": 878,
-      "name": "Science Fiction"
-    },
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 28,
-      "name": "Action"
+      "id": 14,
+      "name": "Fantasy"
     }
   ],
-  "homepage": "https://godzilla.com/pages/godzilla-minus-zero",
-  "id": 1381071,
-  "imdb_id": "tt34384661",
+  "homepage": "",
+  "id": 1741617,
+  "imdb_id": "tt41927454",
   "origin_country": [
-    "JP"
+    "US"
   ],
-  "original_language": "ja",
-  "original_title": "ゴジラ-0.0",
-  "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-  "popularity": 45.6195,
-  "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+  "original_language": "en",
+  "original_title": "Hansel & Gretel's Halloween",
+  "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+  "popularity": 33.7876,
+  "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
   "production_companies": [
     {
-      "id": 882,
-      "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
-      "name": "TOHO",
-      "origin_country": "JP"
-    },
-    {
-      "id": 12386,
-      "logo_path": "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
-      "name": "Robot Communications",
-      "origin_country": "JP"
-    },
-    {
-      "id": 182161,
-      "logo_path": "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
-      "name": "TOHO Studios",
-      "origin_country": "JP"
+      "id": 122637,
+      "logo_path": "/4LCkOlQrZfMIQ2IXmItdHnbsSVc.png",
+      "name": "Devilworks",
+      "origin_country": ""
     }
   ],
-  "production_countries": [
-    {
-      "iso_3166_1": "JP",
-      "name": "Japan"
-    }
-  ],
-  "release_date": "2026-11-03",
-  "revenue": 125400000,
-  "runtime": 135,
+  "production_countries": [],
+  "release_date": "2026-08-01",
+  "revenue": 0,
+  "runtime": 94,
   "softcore": false,
   "spoken_languages": [
-    {
-      "english_name": "Japanese",
-      "iso_639_1": "ja",
-      "name": "日本語"
-    },
     {
       "english_name": "English",
       "iso_639_1": "en",
@@ -76,10 +45,10 @@
     }
   ],
   "status": "Released",
-  "tagline": "There is no third time. Everything ends here.",
-  "title": "Godzilla Minus Zero",
+  "tagline": "",
+  "title": "Hansel & Gretel's Halloween",
   "video": false,
-  "vote_average": 7.629,
-  "vote_count": 371,
+  "vote_average": 7.038,
+  "vote_count": 13,
   "media_type": "movie"
 }
