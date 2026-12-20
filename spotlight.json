@@ -1,48 +1,41 @@
 {
   "adult": false,
-  "backdrop_path": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+  "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
   "belongs_to_collection": null,
-  "budget": 18000000,
+  "budget": 0,
   "genres": [
     {
       "id": 27,
       "name": "Horror"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
     }
   ],
-  "homepage": "http://www.universalpictures.com/movies/other-mommy/",
-  "id": 1400837,
-  "imdb_id": "tt36586020",
+  "homepage": "",
+  "id": 1741617,
+  "imdb_id": "tt41927454",
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_title": "Other Mommy",
-  "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-  "popularity": 32.6134,
-  "poster_path": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+  "original_title": "Hansel & Gretel's Halloween",
+  "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+  "popularity": 33.4433,
+  "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
   "production_companies": [
     {
-      "id": 144586,
-      "logo_path": "/zJpOzVCUgmlNJJJe8PzS5lsurgW.png",
-      "name": "Spin a Black Yarn",
-      "origin_country": "US"
-    },
-    {
-      "id": 314016,
-      "logo_path": "/m9hpJbTXQIJfGSqYqaYDboUyjac.png",
-      "name": "Blumhouse Atomic",
-      "origin_country": "US"
+      "id": 122637,
+      "logo_path": "/4LCkOlQrZfMIQ2IXmItdHnbsSVc.png",
+      "name": "Devilworks",
+      "origin_country": ""
     }
   ],
-  "production_countries": [
-    {
-      "iso_3166_1": "US",
-      "name": "United States"
-    }
-  ],
-  "release_date": "2026-10-07",
-  "revenue": 123408923,
-  "runtime": 93,
+  "production_countries": [],
+  "release_date": "2026-08-01",
+  "revenue": 0,
+  "runtime": 94,
   "softcore": false,
   "spoken_languages": [
     {
@@ -52,10 +45,10 @@
     }
   ],
   "status": "Released",
-  "tagline": "Your mommy won't save you.",
-  "title": "Other Mommy",
+  "tagline": "",
+  "title": "Hansel & Gretel's Halloween",
   "video": false,
-  "vote_average": 6.6,
-  "vote_count": 810,
+  "vote_average": 7.038,
+  "vote_count": 13,
   "media_type": "movie"
 }
