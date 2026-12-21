@@ -1,54 +1,111 @@
 {
   "adult": false,
-  "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+  "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
   "belongs_to_collection": null,
-  "budget": 0,
+  "budget": 10000000,
   "genres": [
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 14,
-      "name": "Fantasy"
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
     }
   ],
-  "homepage": "",
-  "id": 1741617,
-  "imdb_id": "tt41927454",
+  "homepage": "https://app.a24films.com/release/backrooms/522",
+  "id": 1083381,
+  "imdb_id": "tt26657236",
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_title": "Hansel & Gretel's Halloween",
-  "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-  "popularity": 33.4433,
-  "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+  "original_title": "Backrooms",
+  "overview": "A strange doorway appears in the basement of a furniture showroom.",
+  "popularity": 31.4028,
+  "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
   "production_companies": [
     {
-      "id": 122637,
-      "logo_path": "/4LCkOlQrZfMIQ2IXmItdHnbsSVc.png",
-      "name": "Devilworks",
-      "origin_country": ""
+      "id": 76907,
+      "logo_path": "/ygMQtjsKX7BZkCQhQZY82lgnCUO.png",
+      "name": "Atomic Monster",
+      "origin_country": "US"
+    },
+    {
+      "id": 2575,
+      "logo_path": "/9YJrHYlcfHtwtulkFMAies3aFEl.png",
+      "name": "21 Laps Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 41077,
+      "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+      "name": "A24",
+      "origin_country": "US"
+    },
+    {
+      "id": 262307,
+      "logo_path": "/Yt9QqQjZzvdZCRLN5vGoi3dc8n.png",
+      "name": "Phobos",
+      "origin_country": "CA"
+    },
+    {
+      "id": 251729,
+      "logo_path": "/lKT1JrDNMwC9M3HvQQCofbiYtRr.png",
+      "name": "The North Road Company",
+      "origin_country": "US"
     }
   ],
-  "production_countries": [],
-  "release_date": "2026-08-01",
-  "revenue": 0,
-  "runtime": 94,
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    }
+  ],
+  "release_date": "2026-05-27",
+  "revenue": 400383733,
+  "runtime": 111,
   "softcore": false,
   "spoken_languages": [
     {
       "english_name": "English",
       "iso_639_1": "en",
       "name": "English"
+    },
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Português"
+    },
+    {
+      "english_name": "Turkish",
+      "iso_639_1": "tr",
+      "name": "Türkçe"
+    },
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
     }
   ],
   "status": "Released",
-  "tagline": "",
-  "title": "Hansel & Gretel's Halloween",
+  "tagline": "See how far it goes.",
+  "title": "Backrooms",
   "video": false,
-  "vote_average": 7.038,
-  "vote_count": 13,
+  "vote_average": 7,
+  "vote_count": 4368,
   "media_type": "movie"
 }
