@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:12:32.656Z",
+  "generated_at": "2026-12-23T09:58:13.846Z",
   "sections": {
     "new": [
       {
@@ -30,19 +30,6 @@
       },
       {
         "id": 4,
-        "tmdbId": 1480276,
-        "title": "Inherit",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.3",
-        "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 5,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -52,6 +39,19 @@
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 5,
+        "tmdbId": 1480276,
+        "title": "Inherit",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.3",
+        "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
         "section": "new"
       },
       {
@@ -69,32 +69,6 @@
       },
       {
         "id": 7,
-        "tmdbId": 1741617,
-        "title": "Hansel & Gretel's Halloween",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Fantasy",
-        "rating": "6.8",
-        "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-        "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 8,
-        "tmdbId": 1379486,
-        "title": "Victorian Psycho",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "6.3",
-        "tagline": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-        "detail": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 9,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -107,7 +81,20 @@
         "section": "new"
       },
       {
-        "id": 10,
+        "id": 8,
+        "tmdbId": 1741617,
+        "title": "Hansel & Gretel's Halloween",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Fantasy",
+        "rating": "6.8",
+        "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+        "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 9,
         "tmdbId": 1400837,
         "title": "Other Mommy",
         "year": "2026",
@@ -120,16 +107,29 @@
         "section": "new"
       },
       {
-        "id": 11,
-        "tmdbId": 1291595,
-        "title": "Insidious: Out of the Further",
+        "id": 10,
+        "tmdbId": 1379486,
+        "title": "Victorian Psycho",
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "7.6",
-        "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-        "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+        "rating": "6.4",
+        "tagline": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+        "detail": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 11,
+        "tmdbId": 1255833,
+        "title": "Whalefall",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Thriller / Horror",
+        "rating": "7.2",
+        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
         "section": "new"
       }
     ],
@@ -214,6 +214,19 @@
       },
       {
         "id": 18,
+        "tmdbId": 1255833,
+        "title": "Whalefall",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Thriller / Horror",
+        "rating": "7.2",
+        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 19,
         "tmdbId": 760104,
         "title": "X",
         "year": "2022",
@@ -226,7 +239,20 @@
         "section": "kills"
       },
       {
-        "id": 19,
+        "id": 20,
+        "tmdbId": 1233413,
+        "title": "Sinners",
+        "year": "2025",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.5",
+        "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 21,
         "tmdbId": 1291595,
         "title": "Insidious: Out of the Further",
         "year": "2026",
@@ -236,32 +262,6 @@
         "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 20,
-        "tmdbId": 348,
-        "title": "Alien",
-        "year": "1979",
-        "type": "Movie",
-        "genre": "Horror / Sci-Fi",
-        "rating": "8.2",
-        "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-        "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 21,
-        "tmdbId": 694,
-        "title": "The Shining",
-        "year": "1980",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "8.2",
-        "tagline": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-        "detail": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg') center/cover",
         "section": "kills"
       }
     ],
@@ -294,19 +294,6 @@
       },
       {
         "id": 24,
-        "tmdbId": 1413,
-        "title": "American Horror Story",
-        "year": "2011",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.1",
-        "tagline": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-        "detail": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 25,
         "tmdbId": 66732,
         "title": "Stranger Things",
         "year": "2016",
@@ -316,6 +303,19 @@
         "tagline": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
         "detail": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 25,
+        "tmdbId": 1413,
+        "title": "American Horror Story",
+        "year": "2011",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "8.1",
+        "tagline": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+        "detail": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg') center/cover",
         "section": "tv"
       },
       {
@@ -413,19 +413,6 @@
       },
       {
         "id": 33,
-        "tmdbId": 18491,
-        "title": "Neon Genesis Evangelion: The End of Evangelion",
-        "year": "1997",
-        "type": "Movie",
-        "genre": "Sci-Fi / Fantasy",
-        "rating": "8.3",
-        "tagline": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-        "detail": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg') center/cover",
-        "section": "classics"
-      },
-      {
-        "id": 34,
         "tmdbId": 92060,
         "title": "Michael Jackson's Thriller",
         "year": "1983",
@@ -438,7 +425,7 @@
         "section": "classics"
       },
       {
-        "id": 35,
+        "id": 34,
         "tmdbId": 694,
         "title": "The Shining",
         "year": "1980",
@@ -451,20 +438,7 @@
         "section": "classics"
       },
       {
-        "id": 36,
-        "tmdbId": 25237,
-        "title": "Come and See",
-        "year": "1985",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "8.2",
-        "tagline": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
-        "detail": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qNbMsKVzigERgJUbwf8pKyZogpb.jpg') center/cover",
-        "section": "classics"
-      },
-      {
-        "id": 37,
+        "id": 35,
         "tmdbId": 348,
         "title": "Alien",
         "year": "1979",
@@ -477,7 +451,7 @@
         "section": "classics"
       },
       {
-        "id": 38,
+        "id": 36,
         "tmdbId": 1091,
         "title": "The Thing",
         "year": "1982",
@@ -490,7 +464,7 @@
         "section": "classics"
       },
       {
-        "id": 39,
+        "id": 37,
         "tmdbId": 37793,
         "title": "Ghosts",
         "year": "1997",
@@ -503,7 +477,7 @@
         "section": "classics"
       },
       {
-        "id": 40,
+        "id": 38,
         "tmdbId": 234,
         "title": "The Cabinet of Dr. Caligari",
         "year": "1920",
@@ -516,7 +490,7 @@
         "section": "classics"
       },
       {
-        "id": 41,
+        "id": 39,
         "tmdbId": 10728,
         "title": "Faust",
         "year": "1926",
@@ -526,6 +500,32 @@
         "tagline": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
         "detail": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg') center/cover",
+        "section": "classics"
+      },
+      {
+        "id": 40,
+        "tmdbId": 10242,
+        "title": "What Ever Happened to Baby Jane?",
+        "year": "1962",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.9",
+        "tagline": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
+        "detail": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg') center/cover",
+        "section": "classics"
+      },
+      {
+        "id": 41,
+        "tmdbId": 68627,
+        "title": "Even the Wind Is Afraid",
+        "year": "1968",
+        "type": "Movie",
+        "genre": "Mystery / Horror",
+        "rating": "7.8",
+        "tagline": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
+        "detail": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/je6rko1r6YG7Bi3VKe8Wq7B3mjN.jpg') center/cover",
         "section": "classics"
       }
     ]
@@ -559,19 +559,6 @@
     },
     {
       "id": 4,
-      "tmdbId": 1480276,
-      "title": "Inherit",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.3",
-      "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 5,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -581,6 +568,19 @@
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 5,
+      "tmdbId": 1480276,
+      "title": "Inherit",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.3",
+      "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
       "section": "new"
     },
     {
@@ -598,32 +598,6 @@
     },
     {
       "id": 7,
-      "tmdbId": 1741617,
-      "title": "Hansel & Gretel's Halloween",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Fantasy",
-      "rating": "6.8",
-      "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 8,
-      "tmdbId": 1379486,
-      "title": "Victorian Psycho",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "6.3",
-      "tagline": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-      "detail": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 9,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -636,7 +610,20 @@
       "section": "new"
     },
     {
-      "id": 10,
+      "id": 8,
+      "tmdbId": 1741617,
+      "title": "Hansel & Gretel's Halloween",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Fantasy",
+      "rating": "6.8",
+      "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 9,
       "tmdbId": 1400837,
       "title": "Other Mommy",
       "year": "2026",
@@ -649,16 +636,29 @@
       "section": "new"
     },
     {
-      "id": 11,
-      "tmdbId": 1291595,
-      "title": "Insidious: Out of the Further",
+      "id": 10,
+      "tmdbId": 1379486,
+      "title": "Victorian Psycho",
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "7.6",
-      "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+      "rating": "6.4",
+      "tagline": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "detail": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 11,
+      "tmdbId": 1255833,
+      "title": "Whalefall",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Thriller / Horror",
+      "rating": "7.2",
+      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
       "section": "new"
     },
     {
@@ -741,6 +741,19 @@
     },
     {
       "id": 18,
+      "tmdbId": 1255833,
+      "title": "Whalefall",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Thriller / Horror",
+      "rating": "7.2",
+      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 19,
       "tmdbId": 760104,
       "title": "X",
       "year": "2022",
@@ -753,7 +766,20 @@
       "section": "kills"
     },
     {
-      "id": 19,
+      "id": 20,
+      "tmdbId": 1233413,
+      "title": "Sinners",
+      "year": "2025",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.5",
+      "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 21,
       "tmdbId": 1291595,
       "title": "Insidious: Out of the Further",
       "year": "2026",
@@ -763,32 +789,6 @@
       "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 20,
-      "tmdbId": 348,
-      "title": "Alien",
-      "year": "1979",
-      "type": "Movie",
-      "genre": "Horror / Sci-Fi",
-      "rating": "8.2",
-      "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-      "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 21,
-      "tmdbId": 694,
-      "title": "The Shining",
-      "year": "1980",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "8.2",
-      "tagline": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-      "detail": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -819,19 +819,6 @@
     },
     {
       "id": 24,
-      "tmdbId": 1413,
-      "title": "American Horror Story",
-      "year": "2011",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.1",
-      "tagline": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-      "detail": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 25,
       "tmdbId": 66732,
       "title": "Stranger Things",
       "year": "2016",
@@ -841,6 +828,19 @@
       "tagline": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
       "detail": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 25,
+      "tmdbId": 1413,
+      "title": "American Horror Story",
+      "year": "2011",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "8.1",
+      "tagline": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+      "detail": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -936,19 +936,6 @@
     },
     {
       "id": 33,
-      "tmdbId": 18491,
-      "title": "Neon Genesis Evangelion: The End of Evangelion",
-      "year": "1997",
-      "type": "Movie",
-      "genre": "Sci-Fi / Fantasy",
-      "rating": "8.3",
-      "tagline": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-      "detail": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg') center/cover",
-      "section": "classics"
-    },
-    {
-      "id": 34,
       "tmdbId": 92060,
       "title": "Michael Jackson's Thriller",
       "year": "1983",
@@ -961,7 +948,7 @@
       "section": "classics"
     },
     {
-      "id": 35,
+      "id": 34,
       "tmdbId": 694,
       "title": "The Shining",
       "year": "1980",
@@ -974,20 +961,7 @@
       "section": "classics"
     },
     {
-      "id": 36,
-      "tmdbId": 25237,
-      "title": "Come and See",
-      "year": "1985",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "8.2",
-      "tagline": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
-      "detail": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qNbMsKVzigERgJUbwf8pKyZogpb.jpg') center/cover",
-      "section": "classics"
-    },
-    {
-      "id": 37,
+      "id": 35,
       "tmdbId": 348,
       "title": "Alien",
       "year": "1979",
@@ -1000,7 +974,7 @@
       "section": "classics"
     },
     {
-      "id": 38,
+      "id": 36,
       "tmdbId": 1091,
       "title": "The Thing",
       "year": "1982",
@@ -1013,7 +987,7 @@
       "section": "classics"
     },
     {
-      "id": 39,
+      "id": 37,
       "tmdbId": 37793,
       "title": "Ghosts",
       "year": "1997",
@@ -1026,7 +1000,7 @@
       "section": "classics"
     },
     {
-      "id": 40,
+      "id": 38,
       "tmdbId": 234,
       "title": "The Cabinet of Dr. Caligari",
       "year": "1920",
@@ -1039,7 +1013,7 @@
       "section": "classics"
     },
     {
-      "id": 41,
+      "id": 39,
       "tmdbId": 10728,
       "title": "Faust",
       "year": "1926",
@@ -1049,6 +1023,32 @@
       "tagline": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
       "detail": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg') center/cover",
+      "section": "classics"
+    },
+    {
+      "id": 40,
+      "tmdbId": 10242,
+      "title": "What Ever Happened to Baby Jane?",
+      "year": "1962",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.9",
+      "tagline": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
+      "detail": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg') center/cover",
+      "section": "classics"
+    },
+    {
+      "id": 41,
+      "tmdbId": 68627,
+      "title": "Even the Wind Is Afraid",
+      "year": "1968",
+      "type": "Movie",
+      "genre": "Mystery / Horror",
+      "rating": "7.8",
+      "tagline": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
+      "detail": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/je6rko1r6YG7Bi3VKe8Wq7B3mjN.jpg') center/cover",
       "section": "classics"
     }
   ]
