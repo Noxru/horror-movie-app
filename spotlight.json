@@ -1,74 +1,52 @@
 {
   "adult": false,
-  "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+  "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
   "belongs_to_collection": null,
-  "budget": 75000000,
+  "budget": 750000,
   "genres": [
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 878,
-      "name": "Science Fiction"
-    },
-    {
-      "id": 12,
-      "name": "Adventure"
+      "id": 53,
+      "name": "Thriller"
     }
   ],
-  "homepage": "https://residentevil.movie",
-  "id": 1423191,
-  "imdb_id": "tt35538033",
+  "homepage": "http://www.focusfeatures.com/obsession",
+  "id": 1339713,
+  "imdb_id": "tt37287335",
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_title": "Resident Evil",
-  "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-  "popularity": 72.0106,
-  "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+  "original_title": "Obsession",
+  "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+  "popularity": 63.4759,
+  "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
   "production_companies": [
     {
-      "id": 47,
-      "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
-      "name": "Constantin Film",
-      "origin_country": "DE"
+      "id": 155758,
+      "logo_path": "/iZi0zd9ijrcWR9zlEUUthG8d600.png",
+      "name": "Tea Shop Productions",
+      "origin_country": "GB"
     },
     {
-      "id": 240675,
-      "logo_path": "/qBN0r3EbLfDwANllIHmQtSRTBaP.png",
-      "name": "Subconscious",
+      "id": 273145,
+      "logo_path": null,
+      "name": "Under the Shell",
       "origin_country": "US"
     },
     {
-      "id": 829,
-      "logo_path": "/iJo9zP5QCKyBsmKSOcvXd6UDNih.png",
-      "name": "Vertigo Entertainment",
+      "id": 154063,
+      "logo_path": "/r4anaxYa8OL5KaUbU35VkrIe88L.png",
+      "name": "Capstone Pictures",
       "origin_country": "US"
     },
     {
-      "id": 342,
-      "logo_path": "/kZ99mxyNvNgyAFjm7rcl9vfYmU8.png",
-      "name": "Davis Films",
-      "origin_country": "FR"
-    },
-    {
-      "id": 5,
-      "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
-      "name": "Columbia Pictures",
-      "origin_country": "US"
-    },
-    {
-      "id": 125281,
-      "logo_path": "/3hV8pyxzAJgEjiSYVv1WZ0ZYayp.png",
-      "name": "PlayStation Productions",
-      "origin_country": "US"
-    },
-    {
-      "id": 559,
-      "logo_path": "/eC0bWHVjnjUducyA6YFoEFqnPMC.png",
-      "name": "TriStar Pictures",
+      "id": 3172,
+      "logo_path": "/rzKluDcRkIwHZK2pHsiT667A2Kw.png",
+      "name": "Blumhouse Productions",
       "origin_country": "US"
     }
   ],
@@ -78,17 +56,13 @@
       "name": "United States"
     },
     {
-      "iso_3166_1": "DE",
-      "name": "Germany"
-    },
-    {
-      "iso_3166_1": "FR",
-      "name": "France"
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
     }
   ],
-  "release_date": "2026-09-16",
-  "revenue": 422730681,
-  "runtime": 94,
+  "release_date": "2026-05-13",
+  "revenue": 523337158,
+  "runtime": 109,
   "softcore": false,
   "spoken_languages": [
     {
@@ -98,10 +72,10 @@
     }
   ],
   "status": "Released",
-  "tagline": "A new era of evil.",
-  "title": "Resident Evil",
+  "tagline": "Be careful who you wish for…",
+  "title": "Obsession",
   "video": false,
-  "vote_average": 7.5,
-  "vote_count": 3094,
+  "vote_average": 8.134,
+  "vote_count": 7119,
   "media_type": "movie"
 }

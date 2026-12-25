@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:22:01.479Z",
+  "generated_at": "2026-12-25T10:30:29.154Z",
   "sections": {
     "new": [
       {
@@ -17,32 +17,6 @@
       },
       {
         "id": 3,
-        "tmdbId": 1423191,
-        "title": "Resident Evil",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Sci-Fi",
-        "rating": "7.5",
-        "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 4,
-        "tmdbId": 1339713,
-        "title": "Obsession",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "8.1",
-        "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-        "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 5,
         "tmdbId": 1480276,
         "title": "Inherit",
         "year": "2026",
@@ -55,13 +29,39 @@
         "section": "new"
       },
       {
+        "id": 4,
+        "tmdbId": 1423191,
+        "title": "Resident Evil",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Sci-Fi",
+        "rating": "7.5",
+        "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 5,
+        "tmdbId": 1339713,
+        "title": "Obsession",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "8.1",
+        "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+        "section": "new"
+      },
+      {
         "id": 6,
         "tmdbId": 1421903,
         "title": "Werwulf",
         "year": "2026",
         "type": "Movie",
         "genre": "Horror",
-        "rating": "7.8",
+        "rating": "7.6",
         "tagline": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "detail": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg') center/cover",
@@ -95,19 +95,6 @@
       },
       {
         "id": 9,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 10,
         "tmdbId": 1741617,
         "title": "Hansel & Gretel's Halloween",
         "year": "2026",
@@ -120,16 +107,29 @@
         "section": "new"
       },
       {
-        "id": 11,
-        "tmdbId": 1255833,
-        "title": "Whalefall",
+        "id": 10,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
         "year": "2026",
         "type": "Movie",
-        "genre": "Thriller / Horror",
-        "rating": "7.2",
-        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 11,
+        "tmdbId": 1291595,
+        "title": "Insidious: Out of the Further",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.6",
+        "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+        "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
         "section": "new"
       }
     ],
@@ -201,32 +201,6 @@
       },
       {
         "id": 17,
-        "tmdbId": 1400837,
-        "title": "Other Mommy",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.6",
-        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 18,
-        "tmdbId": 1255833,
-        "title": "Whalefall",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Thriller / Horror",
-        "rating": "7.2",
-        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 19,
         "tmdbId": 348,
         "title": "Alien",
         "year": "1979",
@@ -239,7 +213,20 @@
         "section": "kills"
       },
       {
-        "id": 20,
+        "id": 18,
+        "tmdbId": 1400837,
+        "title": "Other Mommy",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "6.6",
+        "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 19,
         "tmdbId": 1291595,
         "title": "Insidious: Out of the Further",
         "year": "2026",
@@ -249,6 +236,19 @@
         "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 20,
+        "tmdbId": 1255833,
+        "title": "Whalefall",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Thriller / Horror",
+        "rating": "7.2",
+        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -439,6 +439,19 @@
       },
       {
         "id": 35,
+        "tmdbId": 25237,
+        "title": "Come and See",
+        "year": "1985",
+        "type": "Movie",
+        "genre": "Horror",
+        "rating": "8.2",
+        "tagline": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
+        "detail": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qNbMsKVzigERgJUbwf8pKyZogpb.jpg') center/cover",
+        "section": "classics"
+      },
+      {
+        "id": 36,
         "tmdbId": 348,
         "title": "Alien",
         "year": "1979",
@@ -451,7 +464,7 @@
         "section": "classics"
       },
       {
-        "id": 36,
+        "id": 37,
         "tmdbId": 1091,
         "title": "The Thing",
         "year": "1982",
@@ -464,7 +477,7 @@
         "section": "classics"
       },
       {
-        "id": 37,
+        "id": 38,
         "tmdbId": 37793,
         "title": "Ghosts",
         "year": "1997",
@@ -477,7 +490,7 @@
         "section": "classics"
       },
       {
-        "id": 38,
+        "id": 39,
         "tmdbId": 234,
         "title": "The Cabinet of Dr. Caligari",
         "year": "1920",
@@ -490,7 +503,7 @@
         "section": "classics"
       },
       {
-        "id": 39,
+        "id": 40,
         "tmdbId": 10728,
         "title": "Faust",
         "year": "1926",
@@ -503,7 +516,7 @@
         "section": "classics"
       },
       {
-        "id": 40,
+        "id": 41,
         "tmdbId": 10242,
         "title": "What Ever Happened to Baby Jane?",
         "year": "1962",
@@ -513,19 +526,6 @@
         "tagline": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
         "detail": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg') center/cover",
-        "section": "classics"
-      },
-      {
-        "id": 41,
-        "tmdbId": 68627,
-        "title": "Even the Wind Is Afraid",
-        "year": "1968",
-        "type": "Movie",
-        "genre": "Mystery / Horror",
-        "rating": "7.8",
-        "tagline": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
-        "detail": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/je6rko1r6YG7Bi3VKe8Wq7B3mjN.jpg') center/cover",
         "section": "classics"
       }
     ]
@@ -546,32 +546,6 @@
     },
     {
       "id": 3,
-      "tmdbId": 1423191,
-      "title": "Resident Evil",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Sci-Fi",
-      "rating": "7.5",
-      "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 4,
-      "tmdbId": 1339713,
-      "title": "Obsession",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "8.1",
-      "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 5,
       "tmdbId": 1480276,
       "title": "Inherit",
       "year": "2026",
@@ -584,13 +558,39 @@
       "section": "new"
     },
     {
+      "id": 4,
+      "tmdbId": 1423191,
+      "title": "Resident Evil",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Sci-Fi",
+      "rating": "7.5",
+      "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 5,
+      "tmdbId": 1339713,
+      "title": "Obsession",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "8.1",
+      "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+      "section": "new"
+    },
+    {
       "id": 6,
       "tmdbId": 1421903,
       "title": "Werwulf",
       "year": "2026",
       "type": "Movie",
       "genre": "Horror",
-      "rating": "7.8",
+      "rating": "7.6",
       "tagline": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "detail": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg') center/cover",
@@ -624,19 +624,6 @@
     },
     {
       "id": 9,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 10,
       "tmdbId": 1741617,
       "title": "Hansel & Gretel's Halloween",
       "year": "2026",
@@ -649,16 +636,29 @@
       "section": "new"
     },
     {
-      "id": 11,
-      "tmdbId": 1255833,
-      "title": "Whalefall",
+      "id": 10,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
       "year": "2026",
       "type": "Movie",
-      "genre": "Thriller / Horror",
-      "rating": "7.2",
-      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 11,
+      "tmdbId": 1291595,
+      "title": "Insidious: Out of the Further",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.6",
+      "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
       "section": "new"
     },
     {
@@ -728,32 +728,6 @@
     },
     {
       "id": 17,
-      "tmdbId": 1400837,
-      "title": "Other Mommy",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.6",
-      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 18,
-      "tmdbId": 1255833,
-      "title": "Whalefall",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Thriller / Horror",
-      "rating": "7.2",
-      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 19,
       "tmdbId": 348,
       "title": "Alien",
       "year": "1979",
@@ -766,7 +740,20 @@
       "section": "kills"
     },
     {
-      "id": 20,
+      "id": 18,
+      "tmdbId": 1400837,
+      "title": "Other Mommy",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "6.6",
+      "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 19,
       "tmdbId": 1291595,
       "title": "Insidious: Out of the Further",
       "year": "2026",
@@ -776,6 +763,19 @@
       "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 20,
+      "tmdbId": 1255833,
+      "title": "Whalefall",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Thriller / Horror",
+      "rating": "7.2",
+      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -962,6 +962,19 @@
     },
     {
       "id": 35,
+      "tmdbId": 25237,
+      "title": "Come and See",
+      "year": "1985",
+      "type": "Movie",
+      "genre": "Horror",
+      "rating": "8.2",
+      "tagline": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
+      "detail": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/qNbMsKVzigERgJUbwf8pKyZogpb.jpg') center/cover",
+      "section": "classics"
+    },
+    {
+      "id": 36,
       "tmdbId": 348,
       "title": "Alien",
       "year": "1979",
@@ -974,7 +987,7 @@
       "section": "classics"
     },
     {
-      "id": 36,
+      "id": 37,
       "tmdbId": 1091,
       "title": "The Thing",
       "year": "1982",
@@ -987,7 +1000,7 @@
       "section": "classics"
     },
     {
-      "id": 37,
+      "id": 38,
       "tmdbId": 37793,
       "title": "Ghosts",
       "year": "1997",
@@ -1000,7 +1013,7 @@
       "section": "classics"
     },
     {
-      "id": 38,
+      "id": 39,
       "tmdbId": 234,
       "title": "The Cabinet of Dr. Caligari",
       "year": "1920",
@@ -1013,7 +1026,7 @@
       "section": "classics"
     },
     {
-      "id": 39,
+      "id": 40,
       "tmdbId": 10728,
       "title": "Faust",
       "year": "1926",
@@ -1026,7 +1039,7 @@
       "section": "classics"
     },
     {
-      "id": 40,
+      "id": 41,
       "tmdbId": 10242,
       "title": "What Ever Happened to Baby Jane?",
       "year": "1962",
@@ -1036,19 +1049,6 @@
       "tagline": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
       "detail": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg') center/cover",
-      "section": "classics"
-    },
-    {
-      "id": 41,
-      "tmdbId": 68627,
-      "title": "Even the Wind Is Afraid",
-      "year": "1968",
-      "type": "Movie",
-      "genre": "Mystery / Horror",
-      "rating": "7.8",
-      "tagline": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
-      "detail": "A group of college students, led by Claudia, decide to investigate a local tower that has figured prominently in disturbing reoccurring dreams Claudia has been having. They are suspended from school for their antics, but Claudia learns from one of the female staff members that the person in the dream is a student who killed herself years before and that the headmistress has seen her ghost.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/je6rko1r6YG7Bi3VKe8Wq7B3mjN.jpg') center/cover",
       "section": "classics"
     }
   ]
