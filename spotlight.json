@@ -1,70 +1,74 @@
 {
   "adult": false,
-  "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-  "belongs_to_collection": null,
-  "budget": 750000,
+  "backdrop_path": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+  "belongs_to_collection": {
+    "id": 1474814,
+    "name": "Godzilla Minus Collection",
+    "poster_path": "/gbo6zavrKwKVcxpV8GKolN8WA4T.jpg",
+    "backdrop_path": "/mTfkjYslpoCm6BC9RlIYgedNwcE.jpg"
+  },
+  "budget": 15000000,
   "genres": [
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 53,
-      "name": "Thriller"
+      "id": 28,
+      "name": "Action"
     }
   ],
-  "homepage": "http://www.focusfeatures.com/obsession",
-  "id": 1339713,
-  "imdb_id": "tt37287335",
+  "homepage": "https://godzilla.com/pages/godzilla-minus-zero",
+  "id": 1381071,
+  "imdb_id": "tt34384661",
   "origin_country": [
-    "US"
+    "JP"
   ],
-  "original_language": "en",
-  "original_title": "Obsession",
-  "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-  "popularity": 63.4759,
-  "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+  "original_language": "ja",
+  "original_title": "ゴジラ-0.0",
+  "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+  "popularity": 34.6048,
+  "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
   "production_companies": [
     {
-      "id": 155758,
-      "logo_path": "/iZi0zd9ijrcWR9zlEUUthG8d600.png",
-      "name": "Tea Shop Productions",
-      "origin_country": "GB"
+      "id": 882,
+      "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+      "name": "TOHO",
+      "origin_country": "JP"
     },
     {
-      "id": 273145,
-      "logo_path": null,
-      "name": "Under the Shell",
-      "origin_country": "US"
+      "id": 12386,
+      "logo_path": "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
+      "name": "Robot Communications",
+      "origin_country": "JP"
     },
     {
-      "id": 154063,
-      "logo_path": "/r4anaxYa8OL5KaUbU35VkrIe88L.png",
-      "name": "Capstone Pictures",
-      "origin_country": "US"
-    },
-    {
-      "id": 3172,
-      "logo_path": "/rzKluDcRkIwHZK2pHsiT667A2Kw.png",
-      "name": "Blumhouse Productions",
-      "origin_country": "US"
+      "id": 182161,
+      "logo_path": "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
+      "name": "TOHO Studios",
+      "origin_country": "JP"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "US",
-      "name": "United States"
-    },
-    {
-      "iso_3166_1": "GB",
-      "name": "United Kingdom"
+      "iso_3166_1": "JP",
+      "name": "Japan"
     }
   ],
-  "release_date": "2026-05-13",
-  "revenue": 523337158,
-  "runtime": 109,
+  "release_date": "2026-11-03",
+  "revenue": 123335383,
+  "runtime": 135,
   "softcore": false,
   "spoken_languages": [
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    },
     {
       "english_name": "English",
       "iso_639_1": "en",
@@ -72,10 +76,10 @@
     }
   ],
   "status": "Released",
-  "tagline": "Be careful who you wish for…",
-  "title": "Obsession",
+  "tagline": "There is no third time. Everything ends here.",
+  "title": "Godzilla Minus Zero",
   "video": false,
-  "vote_average": 8.134,
-  "vote_count": 7119,
+  "vote_average": 7.652,
+  "vote_count": 381,
   "media_type": "movie"
 }

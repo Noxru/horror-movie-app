@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:30:29.154Z",
+  "generated_at": "2026-12-26T09:57:29.109Z",
   "sections": {
     "new": [
       {
@@ -17,19 +17,6 @@
       },
       {
         "id": 3,
-        "tmdbId": 1480276,
-        "title": "Inherit",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.3",
-        "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 4,
         "tmdbId": 1423191,
         "title": "Resident Evil",
         "year": "2026",
@@ -39,6 +26,19 @@
         "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 4,
+        "tmdbId": 1480276,
+        "title": "Inherit",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "8.0",
+        "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
         "section": "new"
       },
       {
@@ -95,19 +95,6 @@
       },
       {
         "id": 9,
-        "tmdbId": 1741617,
-        "title": "Hansel & Gretel's Halloween",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Fantasy",
-        "rating": "6.8",
-        "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-        "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 10,
         "tmdbId": 1400837,
         "title": "Other Mommy",
         "year": "2026",
@@ -117,6 +104,19 @@
         "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
         "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 10,
+        "tmdbId": 1741617,
+        "title": "Hansel & Gretel's Halloween",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Fantasy",
+        "rating": "6.8",
+        "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+        "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
         "section": "new"
       },
       {
@@ -240,19 +240,6 @@
       },
       {
         "id": 20,
-        "tmdbId": 1255833,
-        "title": "Whalefall",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Thriller / Horror",
-        "rating": "7.2",
-        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 21,
         "tmdbId": 760104,
         "title": "X",
         "year": "2022",
@@ -262,6 +249,19 @@
         "tagline": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
         "detail": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/lopZSVtXzhFY603E9OqF7O1YKsh.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 21,
+        "tmdbId": 1255833,
+        "title": "Whalefall",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Thriller / Horror",
+        "rating": "7.2",
+        "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
         "section": "kills"
       }
     ],
@@ -346,19 +346,6 @@
       },
       {
         "id": 28,
-        "tmdbId": 330613,
-        "title": "The Rules",
-        "year": "2026",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.7",
-        "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-        "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 29,
         "tmdbId": 42009,
         "title": "Black Mirror",
         "year": "2011",
@@ -368,6 +355,19 @@
         "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
         "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 29,
+        "tmdbId": 330613,
+        "title": "The Rules",
+        "year": "2026",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "8.7",
+        "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+        "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
         "section": "tv"
       },
       {
@@ -385,15 +385,15 @@
       },
       {
         "id": 31,
-        "tmdbId": 6357,
-        "title": "The Twilight Zone",
-        "year": "1959",
+        "tmdbId": 61374,
+        "title": "Tokyo Ghoul",
+        "year": "2014",
         "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.5",
-        "tagline": "An anthology series containing drama, psychological thriller, fantasy, science fiction, suspense, and/or horror, often concluding with a macabre or unexpected twist.",
-        "detail": "An anthology series containing drama, psychological thriller, fantasy, science fiction, suspense, and/or horror, often concluding with a macabre or unexpected twist.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/7uY4pCOxbEdv4M8jTE4uMPVoSIW.jpg') center/cover",
+        "genre": "Horror",
+        "rating": "8.2",
+        "tagline": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
+        "detail": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -413,6 +413,19 @@
       },
       {
         "id": 33,
+        "tmdbId": 18491,
+        "title": "Neon Genesis Evangelion: The End of Evangelion",
+        "year": "1997",
+        "type": "Movie",
+        "genre": "Sci-Fi / Fantasy",
+        "rating": "8.3",
+        "tagline": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+        "detail": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg') center/cover",
+        "section": "classics"
+      },
+      {
+        "id": 34,
         "tmdbId": 92060,
         "title": "Michael Jackson's Thriller",
         "year": "1983",
@@ -425,7 +438,7 @@
         "section": "classics"
       },
       {
-        "id": 34,
+        "id": 35,
         "tmdbId": 694,
         "title": "The Shining",
         "year": "1980",
@@ -438,7 +451,7 @@
         "section": "classics"
       },
       {
-        "id": 35,
+        "id": 36,
         "tmdbId": 25237,
         "title": "Come and See",
         "year": "1985",
@@ -451,7 +464,7 @@
         "section": "classics"
       },
       {
-        "id": 36,
+        "id": 37,
         "tmdbId": 348,
         "title": "Alien",
         "year": "1979",
@@ -464,7 +477,7 @@
         "section": "classics"
       },
       {
-        "id": 37,
+        "id": 38,
         "tmdbId": 1091,
         "title": "The Thing",
         "year": "1982",
@@ -477,7 +490,7 @@
         "section": "classics"
       },
       {
-        "id": 38,
+        "id": 39,
         "tmdbId": 37793,
         "title": "Ghosts",
         "year": "1997",
@@ -490,7 +503,7 @@
         "section": "classics"
       },
       {
-        "id": 39,
+        "id": 40,
         "tmdbId": 234,
         "title": "The Cabinet of Dr. Caligari",
         "year": "1920",
@@ -503,7 +516,7 @@
         "section": "classics"
       },
       {
-        "id": 40,
+        "id": 41,
         "tmdbId": 10728,
         "title": "Faust",
         "year": "1926",
@@ -513,19 +526,6 @@
         "tagline": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
         "detail": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg') center/cover",
-        "section": "classics"
-      },
-      {
-        "id": 41,
-        "tmdbId": 10242,
-        "title": "What Ever Happened to Baby Jane?",
-        "year": "1962",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.9",
-        "tagline": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
-        "detail": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg') center/cover",
         "section": "classics"
       }
     ]
@@ -546,19 +546,6 @@
     },
     {
       "id": 3,
-      "tmdbId": 1480276,
-      "title": "Inherit",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.3",
-      "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 4,
       "tmdbId": 1423191,
       "title": "Resident Evil",
       "year": "2026",
@@ -568,6 +555,19 @@
       "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 4,
+      "tmdbId": 1480276,
+      "title": "Inherit",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "8.0",
+      "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
       "section": "new"
     },
     {
@@ -624,19 +624,6 @@
     },
     {
       "id": 9,
-      "tmdbId": 1741617,
-      "title": "Hansel & Gretel's Halloween",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Fantasy",
-      "rating": "6.8",
-      "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 10,
       "tmdbId": 1400837,
       "title": "Other Mommy",
       "year": "2026",
@@ -646,6 +633,19 @@
       "tagline": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "detail": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 10,
+      "tmdbId": 1741617,
+      "title": "Hansel & Gretel's Halloween",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Fantasy",
+      "rating": "6.8",
+      "tagline": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "detail": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg') center/cover",
       "section": "new"
     },
     {
@@ -767,19 +767,6 @@
     },
     {
       "id": 20,
-      "tmdbId": 1255833,
-      "title": "Whalefall",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Thriller / Horror",
-      "rating": "7.2",
-      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 21,
       "tmdbId": 760104,
       "title": "X",
       "year": "2022",
@@ -789,6 +776,19 @@
       "tagline": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
       "detail": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/lopZSVtXzhFY603E9OqF7O1YKsh.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 21,
+      "tmdbId": 1255833,
+      "title": "Whalefall",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Thriller / Horror",
+      "rating": "7.2",
+      "tagline": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "detail": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -871,19 +871,6 @@
     },
     {
       "id": 28,
-      "tmdbId": 330613,
-      "title": "The Rules",
-      "year": "2026",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.7",
-      "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-      "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 29,
       "tmdbId": 42009,
       "title": "Black Mirror",
       "year": "2011",
@@ -893,6 +880,19 @@
       "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
       "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 29,
+      "tmdbId": 330613,
+      "title": "The Rules",
+      "year": "2026",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "8.7",
+      "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+      "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -910,15 +910,15 @@
     },
     {
       "id": 31,
-      "tmdbId": 6357,
-      "title": "The Twilight Zone",
-      "year": "1959",
+      "tmdbId": 61374,
+      "title": "Tokyo Ghoul",
+      "year": "2014",
       "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.5",
-      "tagline": "An anthology series containing drama, psychological thriller, fantasy, science fiction, suspense, and/or horror, often concluding with a macabre or unexpected twist.",
-      "detail": "An anthology series containing drama, psychological thriller, fantasy, science fiction, suspense, and/or horror, often concluding with a macabre or unexpected twist.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/7uY4pCOxbEdv4M8jTE4uMPVoSIW.jpg') center/cover",
+      "genre": "Horror",
+      "rating": "8.2",
+      "tagline": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
+      "detail": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -936,6 +936,19 @@
     },
     {
       "id": 33,
+      "tmdbId": 18491,
+      "title": "Neon Genesis Evangelion: The End of Evangelion",
+      "year": "1997",
+      "type": "Movie",
+      "genre": "Sci-Fi / Fantasy",
+      "rating": "8.3",
+      "tagline": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+      "detail": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg') center/cover",
+      "section": "classics"
+    },
+    {
+      "id": 34,
       "tmdbId": 92060,
       "title": "Michael Jackson's Thriller",
       "year": "1983",
@@ -948,7 +961,7 @@
       "section": "classics"
     },
     {
-      "id": 34,
+      "id": 35,
       "tmdbId": 694,
       "title": "The Shining",
       "year": "1980",
@@ -961,7 +974,7 @@
       "section": "classics"
     },
     {
-      "id": 35,
+      "id": 36,
       "tmdbId": 25237,
       "title": "Come and See",
       "year": "1985",
@@ -974,7 +987,7 @@
       "section": "classics"
     },
     {
-      "id": 36,
+      "id": 37,
       "tmdbId": 348,
       "title": "Alien",
       "year": "1979",
@@ -987,7 +1000,7 @@
       "section": "classics"
     },
     {
-      "id": 37,
+      "id": 38,
       "tmdbId": 1091,
       "title": "The Thing",
       "year": "1982",
@@ -1000,7 +1013,7 @@
       "section": "classics"
     },
     {
-      "id": 38,
+      "id": 39,
       "tmdbId": 37793,
       "title": "Ghosts",
       "year": "1997",
@@ -1013,7 +1026,7 @@
       "section": "classics"
     },
     {
-      "id": 39,
+      "id": 40,
       "tmdbId": 234,
       "title": "The Cabinet of Dr. Caligari",
       "year": "1920",
@@ -1026,7 +1039,7 @@
       "section": "classics"
     },
     {
-      "id": 40,
+      "id": 41,
       "tmdbId": 10728,
       "title": "Faust",
       "year": "1926",
@@ -1036,19 +1049,6 @@
       "tagline": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
       "detail": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg') center/cover",
-      "section": "classics"
-    },
-    {
-      "id": 41,
-      "tmdbId": 10242,
-      "title": "What Ever Happened to Baby Jane?",
-      "year": "1962",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.9",
-      "tagline": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
-      "detail": "A former vaudeville child star viciously torments her paraplegic sister in their decaying Hollywood mansion.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg') center/cover",
       "section": "classics"
     }
   ]
