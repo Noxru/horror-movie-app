@@ -1,85 +1,111 @@
 {
   "adult": false,
-  "backdrop_path": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-  "belongs_to_collection": {
-    "id": 1474814,
-    "name": "Godzilla Minus Collection",
-    "poster_path": "/gbo6zavrKwKVcxpV8GKolN8WA4T.jpg",
-    "backdrop_path": "/mTfkjYslpoCm6BC9RlIYgedNwcE.jpg"
-  },
-  "budget": 15000000,
+  "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+  "belongs_to_collection": null,
+  "budget": 10000000,
   "genres": [
-    {
-      "id": 878,
-      "name": "Science Fiction"
-    },
     {
       "id": 27,
       "name": "Horror"
     },
     {
-      "id": 28,
-      "name": "Action"
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
     }
   ],
-  "homepage": "https://godzilla.com/pages/godzilla-minus-zero",
-  "id": 1381071,
-  "imdb_id": "tt34384661",
+  "homepage": "https://app.a24films.com/release/backrooms/522",
+  "id": 1083381,
+  "imdb_id": "tt26657236",
   "origin_country": [
-    "JP"
+    "US"
   ],
-  "original_language": "ja",
-  "original_title": "ゴジラ-0.0",
-  "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-  "popularity": 34.6048,
-  "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+  "original_language": "en",
+  "original_title": "Backrooms",
+  "overview": "A strange doorway appears in the basement of a furniture showroom.",
+  "popularity": 37.8784,
+  "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
   "production_companies": [
     {
-      "id": 882,
-      "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
-      "name": "TOHO",
-      "origin_country": "JP"
+      "id": 76907,
+      "logo_path": "/ygMQtjsKX7BZkCQhQZY82lgnCUO.png",
+      "name": "Atomic Monster",
+      "origin_country": "US"
     },
     {
-      "id": 12386,
-      "logo_path": "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
-      "name": "Robot Communications",
-      "origin_country": "JP"
+      "id": 2575,
+      "logo_path": "/9YJrHYlcfHtwtulkFMAies3aFEl.png",
+      "name": "21 Laps Entertainment",
+      "origin_country": "US"
     },
     {
-      "id": 182161,
-      "logo_path": "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
-      "name": "TOHO Studios",
-      "origin_country": "JP"
+      "id": 41077,
+      "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+      "name": "A24",
+      "origin_country": "US"
+    },
+    {
+      "id": 262307,
+      "logo_path": "/Yt9QqQjZzvdZCRLN5vGoi3dc8n.png",
+      "name": "Phobos",
+      "origin_country": "CA"
+    },
+    {
+      "id": 251729,
+      "logo_path": "/lKT1JrDNMwC9M3HvQQCofbiYtRr.png",
+      "name": "The North Road Company",
+      "origin_country": "US"
     }
   ],
   "production_countries": [
     {
-      "iso_3166_1": "JP",
-      "name": "Japan"
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
     }
   ],
-  "release_date": "2026-11-03",
-  "revenue": 123335383,
-  "runtime": 135,
+  "release_date": "2026-05-27",
+  "revenue": 400383733,
+  "runtime": 111,
   "softcore": false,
   "spoken_languages": [
-    {
-      "english_name": "Japanese",
-      "iso_639_1": "ja",
-      "name": "日本語"
-    },
     {
       "english_name": "English",
       "iso_639_1": "en",
       "name": "English"
+    },
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Português"
+    },
+    {
+      "english_name": "Turkish",
+      "iso_639_1": "tr",
+      "name": "Türkçe"
+    },
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
     }
   ],
   "status": "Released",
-  "tagline": "There is no third time. Everything ends here.",
-  "title": "Godzilla Minus Zero",
+  "tagline": "See how far it goes.",
+  "title": "Backrooms",
   "video": false,
-  "vote_average": 7.652,
-  "vote_count": 381,
+  "vote_average": 6.969,
+  "vote_count": 4416,
   "media_type": "movie"
 }
