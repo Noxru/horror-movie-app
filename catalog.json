@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:28:42.524Z",
+  "generated_at": "2026-12-29T10:57:27.419Z",
   "sections": {
     "new": [
       {
@@ -17,19 +17,6 @@
       },
       {
         "id": 3,
-        "tmdbId": 1400940,
-        "title": "Clayface",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.7",
-        "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 4,
         "tmdbId": 1423191,
         "title": "Resident Evil",
         "year": "2026",
@@ -42,7 +29,7 @@
         "section": "new"
       },
       {
-        "id": 5,
+        "id": 4,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -52,6 +39,19 @@
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 5,
+        "tmdbId": 1400940,
+        "title": "Clayface",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "7.7",
+        "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
         "section": "new"
       },
       {
@@ -69,19 +69,6 @@
       },
       {
         "id": 7,
-        "tmdbId": 1083381,
-        "title": "Backrooms",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Mystery",
-        "rating": "7.0",
-        "tagline": "A strange doorway appears in the basement of a furniture showroom.",
-        "detail": "A strange doorway appears in the basement of a furniture showroom.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 8,
         "tmdbId": 1381071,
         "title": "Godzilla Minus Zero",
         "year": "2026",
@@ -91,6 +78,19 @@
         "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
         "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 8,
+        "tmdbId": 1083381,
+        "title": "Backrooms",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Mystery",
+        "rating": "7.0",
+        "tagline": "A strange doorway appears in the basement of a furniture showroom.",
+        "detail": "A strange doorway appears in the basement of a furniture showroom.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
         "section": "new"
       },
       {
@@ -136,19 +136,6 @@
     "kills": [
       {
         "id": 12,
-        "tmdbId": 1400940,
-        "title": "Clayface",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.7",
-        "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 13,
         "tmdbId": 1423191,
         "title": "Resident Evil",
         "year": "2026",
@@ -161,7 +148,7 @@
         "section": "kills"
       },
       {
-        "id": 14,
+        "id": 13,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -174,20 +161,20 @@
         "section": "kills"
       },
       {
-        "id": 15,
-        "tmdbId": 1083381,
-        "title": "Backrooms",
+        "id": 14,
+        "tmdbId": 1400940,
+        "title": "Clayface",
         "year": "2026",
         "type": "Movie",
-        "genre": "Horror / Mystery",
-        "rating": "7.0",
-        "tagline": "A strange doorway appears in the basement of a furniture showroom.",
-        "detail": "A strange doorway appears in the basement of a furniture showroom.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+        "genre": "Horror / Thriller",
+        "rating": "7.7",
+        "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
         "section": "kills"
       },
       {
-        "id": 16,
+        "id": 15,
         "tmdbId": 1381071,
         "title": "Godzilla Minus Zero",
         "year": "2026",
@@ -197,6 +184,19 @@
         "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
         "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 16,
+        "tmdbId": 1083381,
+        "title": "Backrooms",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Mystery",
+        "rating": "7.0",
+        "tagline": "A strange doorway appears in the basement of a furniture showroom.",
+        "detail": "A strange doorway appears in the basement of a furniture showroom.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -214,19 +214,6 @@
       },
       {
         "id": 18,
-        "tmdbId": 348,
-        "title": "Alien",
-        "year": "1979",
-        "type": "Movie",
-        "genre": "Horror / Sci-Fi",
-        "rating": "8.2",
-        "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-        "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 19,
         "tmdbId": 1291595,
         "title": "Insidious: Out of the Further",
         "year": "2026",
@@ -236,6 +223,19 @@
         "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 19,
+        "tmdbId": 348,
+        "title": "Alien",
+        "year": "1979",
+        "type": "Movie",
+        "genre": "Horror / Sci-Fi",
+        "rating": "8.2",
+        "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -333,32 +333,6 @@
       },
       {
         "id": 27,
-        "tmdbId": 42009,
-        "title": "Black Mirror",
-        "year": "2011",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.3",
-        "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-        "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 28,
-        "tmdbId": 117488,
-        "title": "Yellowjackets",
-        "year": "2021",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "7.4",
-        "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-        "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 29,
         "tmdbId": 71488,
         "title": "Tales of the Bizarre",
         "year": "1990",
@@ -371,20 +345,33 @@
         "section": "tv"
       },
       {
-        "id": 30,
-        "tmdbId": 330613,
-        "title": "The Rules",
-        "year": "2026",
+        "id": 28,
+        "tmdbId": 42009,
+        "title": "Black Mirror",
+        "year": "2011",
         "type": "TV",
         "genre": "Mystery",
-        "rating": "8.7",
-        "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-        "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
+        "rating": "8.3",
+        "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+        "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
         "section": "tv"
       },
       {
-        "id": 31,
+        "id": 29,
+        "tmdbId": 117488,
+        "title": "Yellowjackets",
+        "year": "2021",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "7.4",
+        "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+        "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 30,
         "tmdbId": 61374,
         "title": "Tokyo Ghoul",
         "year": "2014",
@@ -394,6 +381,19 @@
         "tagline": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
         "detail": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 31,
+        "tmdbId": 8974,
+        "title": "Hell Girl",
+        "year": "2005",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "8.1",
+        "tagline": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+        "detail": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/l50Wjrt2m362DjsKZVTpU2sp5L5.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -486,7 +486,7 @@
         "rating": "8.1",
         "tagline": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
         "detail": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg') center/cover",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/ob1NaOSYDC4iBaFkTgIUecaMFGT.jpg') center/cover",
         "section": "classics"
       },
       {
@@ -546,19 +546,6 @@
     },
     {
       "id": 3,
-      "tmdbId": 1400940,
-      "title": "Clayface",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.7",
-      "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 4,
       "tmdbId": 1423191,
       "title": "Resident Evil",
       "year": "2026",
@@ -571,7 +558,7 @@
       "section": "new"
     },
     {
-      "id": 5,
+      "id": 4,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -581,6 +568,19 @@
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 5,
+      "tmdbId": 1400940,
+      "title": "Clayface",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "7.7",
+      "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
       "section": "new"
     },
     {
@@ -598,19 +598,6 @@
     },
     {
       "id": 7,
-      "tmdbId": 1083381,
-      "title": "Backrooms",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Mystery",
-      "rating": "7.0",
-      "tagline": "A strange doorway appears in the basement of a furniture showroom.",
-      "detail": "A strange doorway appears in the basement of a furniture showroom.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 8,
       "tmdbId": 1381071,
       "title": "Godzilla Minus Zero",
       "year": "2026",
@@ -620,6 +607,19 @@
       "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 8,
+      "tmdbId": 1083381,
+      "title": "Backrooms",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Mystery",
+      "rating": "7.0",
+      "tagline": "A strange doorway appears in the basement of a furniture showroom.",
+      "detail": "A strange doorway appears in the basement of a furniture showroom.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
       "section": "new"
     },
     {
@@ -663,19 +663,6 @@
     },
     {
       "id": 12,
-      "tmdbId": 1400940,
-      "title": "Clayface",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.7",
-      "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 13,
       "tmdbId": 1423191,
       "title": "Resident Evil",
       "year": "2026",
@@ -688,7 +675,7 @@
       "section": "kills"
     },
     {
-      "id": 14,
+      "id": 13,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -701,20 +688,20 @@
       "section": "kills"
     },
     {
-      "id": 15,
-      "tmdbId": 1083381,
-      "title": "Backrooms",
+      "id": 14,
+      "tmdbId": 1400940,
+      "title": "Clayface",
       "year": "2026",
       "type": "Movie",
-      "genre": "Horror / Mystery",
-      "rating": "7.0",
-      "tagline": "A strange doorway appears in the basement of a furniture showroom.",
-      "detail": "A strange doorway appears in the basement of a furniture showroom.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+      "genre": "Horror / Thriller",
+      "rating": "7.7",
+      "tagline": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "detail": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg') center/cover",
       "section": "kills"
     },
     {
-      "id": 16,
+      "id": 15,
       "tmdbId": 1381071,
       "title": "Godzilla Minus Zero",
       "year": "2026",
@@ -724,6 +711,19 @@
       "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 16,
+      "tmdbId": 1083381,
+      "title": "Backrooms",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Mystery",
+      "rating": "7.0",
+      "tagline": "A strange doorway appears in the basement of a furniture showroom.",
+      "detail": "A strange doorway appears in the basement of a furniture showroom.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -741,19 +741,6 @@
     },
     {
       "id": 18,
-      "tmdbId": 348,
-      "title": "Alien",
-      "year": "1979",
-      "type": "Movie",
-      "genre": "Horror / Sci-Fi",
-      "rating": "8.2",
-      "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-      "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 19,
       "tmdbId": 1291595,
       "title": "Insidious: Out of the Further",
       "year": "2026",
@@ -763,6 +750,19 @@
       "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 19,
+      "tmdbId": 348,
+      "title": "Alien",
+      "year": "1979",
+      "type": "Movie",
+      "genre": "Horror / Sci-Fi",
+      "rating": "8.2",
+      "tagline": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+      "detail": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -858,32 +858,6 @@
     },
     {
       "id": 27,
-      "tmdbId": 42009,
-      "title": "Black Mirror",
-      "year": "2011",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.3",
-      "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-      "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 28,
-      "tmdbId": 117488,
-      "title": "Yellowjackets",
-      "year": "2021",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "7.4",
-      "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-      "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 29,
       "tmdbId": 71488,
       "title": "Tales of the Bizarre",
       "year": "1990",
@@ -896,20 +870,33 @@
       "section": "tv"
     },
     {
-      "id": 30,
-      "tmdbId": 330613,
-      "title": "The Rules",
-      "year": "2026",
+      "id": 28,
+      "tmdbId": 42009,
+      "title": "Black Mirror",
+      "year": "2011",
       "type": "TV",
       "genre": "Mystery",
-      "rating": "8.7",
-      "tagline": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-      "detail": "Haunted by his past, Metha takes a night shift at a mysterious convenience store where breaking its strange rules leads to supernatural death, forcing him to confront both the store's dark secrets and his own sins.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/IECgq0Hd4ezuyGhbQgQawURGKT.jpg') center/cover",
+      "rating": "8.3",
+      "tagline": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+      "detail": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg') center/cover",
       "section": "tv"
     },
     {
-      "id": 31,
+      "id": 29,
+      "tmdbId": 117488,
+      "title": "Yellowjackets",
+      "year": "2021",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "7.4",
+      "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 30,
       "tmdbId": 61374,
       "title": "Tokyo Ghoul",
       "year": "2014",
@@ -919,6 +906,19 @@
       "tagline": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
       "detail": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 31,
+      "tmdbId": 8974,
+      "title": "Hell Girl",
+      "year": "2005",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "8.1",
+      "tagline": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+      "detail": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/l50Wjrt2m362DjsKZVTpU2sp5L5.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -1009,7 +1009,7 @@
       "rating": "8.1",
       "tagline": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
       "detail": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg') center/cover",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/ob1NaOSYDC4iBaFkTgIUecaMFGT.jpg') center/cover",
       "section": "classics"
     },
     {
