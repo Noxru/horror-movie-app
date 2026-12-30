@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:57:27.419Z",
+  "generated_at": "2026-12-30T10:44:46.136Z",
   "sections": {
     "new": [
       {
@@ -9,7 +9,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror",
-        "rating": "7.6",
+        "rating": "7.7",
         "tagline": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "detail": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg') center/cover",
@@ -17,19 +17,6 @@
       },
       {
         "id": 3,
-        "tmdbId": 1423191,
-        "title": "Resident Evil",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Sci-Fi",
-        "rating": "7.5",
-        "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 4,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -39,6 +26,19 @@
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 4,
+        "tmdbId": 1423191,
+        "title": "Resident Evil",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Sci-Fi",
+        "rating": "7.5",
+        "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
         "section": "new"
       },
       {
@@ -61,7 +61,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "8.0",
+        "rating": "7.8",
         "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
         "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
@@ -69,19 +69,6 @@
       },
       {
         "id": 7,
-        "tmdbId": 1381071,
-        "title": "Godzilla Minus Zero",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Sci-Fi / Horror",
-        "rating": "7.6",
-        "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
-        "section": "new"
-      },
-      {
-        "id": 8,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -91,6 +78,19 @@
         "tagline": "A strange doorway appears in the basement of a furniture showroom.",
         "detail": "A strange doorway appears in the basement of a furniture showroom.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+        "section": "new"
+      },
+      {
+        "id": 8,
+        "tmdbId": 1381071,
+        "title": "Godzilla Minus Zero",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Sci-Fi / Horror",
+        "rating": "7.6",
+        "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
         "section": "new"
       },
       {
@@ -136,19 +136,6 @@
     "kills": [
       {
         "id": 12,
-        "tmdbId": 1423191,
-        "title": "Resident Evil",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Horror / Sci-Fi",
-        "rating": "7.5",
-        "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 13,
         "tmdbId": 1339713,
         "title": "Obsession",
         "year": "2026",
@@ -158,6 +145,19 @@
         "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 13,
+        "tmdbId": 1423191,
+        "title": "Resident Evil",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Horror / Sci-Fi",
+        "rating": "7.5",
+        "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -175,19 +175,6 @@
       },
       {
         "id": 15,
-        "tmdbId": 1381071,
-        "title": "Godzilla Minus Zero",
-        "year": "2026",
-        "type": "Movie",
-        "genre": "Sci-Fi / Horror",
-        "rating": "7.6",
-        "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 16,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -197,6 +184,19 @@
         "tagline": "A strange doorway appears in the basement of a furniture showroom.",
         "detail": "A strange doorway appears in the basement of a furniture showroom.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 16,
+        "tmdbId": 1381071,
+        "title": "Godzilla Minus Zero",
+        "year": "2026",
+        "type": "Movie",
+        "genre": "Sci-Fi / Horror",
+        "rating": "7.6",
+        "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
         "section": "kills"
       },
       {
@@ -240,47 +240,34 @@
       },
       {
         "id": 20,
-        "tmdbId": 1311031,
-        "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "tmdbId": 1233413,
+        "title": "Sinners",
         "year": "2025",
         "type": "Movie",
-        "genre": "Fantasy / Horror",
-        "rating": "8.8",
-        "tagline": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-        "detail": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg') center/cover",
+        "genre": "Horror / Thriller",
+        "rating": "7.5",
+        "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
         "section": "kills"
       },
       {
         "id": 21,
-        "tmdbId": 927,
-        "title": "Gremlins",
-        "year": "1984",
+        "tmdbId": 694,
+        "title": "The Shining",
+        "year": "1980",
         "type": "Movie",
-        "genre": "Fantasy / Horror",
-        "rating": "7.2",
-        "tagline": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
-        "detail": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg') center/cover",
+        "genre": "Horror / Thriller",
+        "rating": "8.2",
+        "tagline": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "detail": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg') center/cover",
         "section": "kills"
       }
     ],
     "tv": [
       {
         "id": 22,
-        "tmdbId": 1622,
-        "title": "Supernatural",
-        "year": "2005",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.3",
-        "tagline": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
-        "detail": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 23,
         "tmdbId": 124364,
         "title": "FROM",
         "year": "2022",
@@ -290,6 +277,19 @@
         "tagline": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
         "detail": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 23,
+        "tmdbId": 1622,
+        "title": "Supernatural",
+        "year": "2005",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "8.3",
+        "tagline": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
+        "detail": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg') center/cover",
         "section": "tv"
       },
       {
@@ -359,6 +359,19 @@
       },
       {
         "id": 29,
+        "tmdbId": 8974,
+        "title": "Hell Girl",
+        "year": "2005",
+        "type": "TV",
+        "genre": "Mystery",
+        "rating": "8.1",
+        "tagline": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+        "detail": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/l50Wjrt2m362DjsKZVTpU2sp5L5.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 30,
         "tmdbId": 117488,
         "title": "Yellowjackets",
         "year": "2021",
@@ -371,7 +384,7 @@
         "section": "tv"
       },
       {
-        "id": 30,
+        "id": 31,
         "tmdbId": 61374,
         "title": "Tokyo Ghoul",
         "year": "2014",
@@ -381,19 +394,6 @@
         "tagline": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
         "detail": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 31,
-        "tmdbId": 8974,
-        "title": "Hell Girl",
-        "year": "2005",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "8.1",
-        "tagline": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
-        "detail": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/l50Wjrt2m362DjsKZVTpU2sp5L5.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -538,7 +538,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror",
-      "rating": "7.6",
+      "rating": "7.7",
       "tagline": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "detail": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg') center/cover",
@@ -546,19 +546,6 @@
     },
     {
       "id": 3,
-      "tmdbId": 1423191,
-      "title": "Resident Evil",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Sci-Fi",
-      "rating": "7.5",
-      "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 4,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -568,6 +555,19 @@
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 4,
+      "tmdbId": 1423191,
+      "title": "Resident Evil",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Sci-Fi",
+      "rating": "7.5",
+      "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
       "section": "new"
     },
     {
@@ -590,7 +590,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "8.0",
+      "rating": "7.8",
       "tagline": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
       "detail": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg') center/cover",
@@ -598,19 +598,6 @@
     },
     {
       "id": 7,
-      "tmdbId": 1381071,
-      "title": "Godzilla Minus Zero",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Sci-Fi / Horror",
-      "rating": "7.6",
-      "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
-      "section": "new"
-    },
-    {
-      "id": 8,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -620,6 +607,19 @@
       "tagline": "A strange doorway appears in the basement of a furniture showroom.",
       "detail": "A strange doorway appears in the basement of a furniture showroom.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+      "section": "new"
+    },
+    {
+      "id": 8,
+      "tmdbId": 1381071,
+      "title": "Godzilla Minus Zero",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Sci-Fi / Horror",
+      "rating": "7.6",
+      "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
       "section": "new"
     },
     {
@@ -663,19 +663,6 @@
     },
     {
       "id": 12,
-      "tmdbId": 1423191,
-      "title": "Resident Evil",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Horror / Sci-Fi",
-      "rating": "7.5",
-      "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 13,
       "tmdbId": 1339713,
       "title": "Obsession",
       "year": "2026",
@@ -685,6 +672,19 @@
       "tagline": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "detail": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 13,
+      "tmdbId": 1423191,
+      "title": "Resident Evil",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Horror / Sci-Fi",
+      "rating": "7.5",
+      "tagline": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "detail": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -702,19 +702,6 @@
     },
     {
       "id": 15,
-      "tmdbId": 1381071,
-      "title": "Godzilla Minus Zero",
-      "year": "2026",
-      "type": "Movie",
-      "genre": "Sci-Fi / Horror",
-      "rating": "7.6",
-      "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 16,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -724,6 +711,19 @@
       "tagline": "A strange doorway appears in the basement of a furniture showroom.",
       "detail": "A strange doorway appears in the basement of a furniture showroom.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 16,
+      "tmdbId": 1381071,
+      "title": "Godzilla Minus Zero",
+      "year": "2026",
+      "type": "Movie",
+      "genre": "Sci-Fi / Horror",
+      "rating": "7.6",
+      "tagline": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "detail": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -767,45 +767,32 @@
     },
     {
       "id": 20,
-      "tmdbId": 1311031,
-      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "tmdbId": 1233413,
+      "title": "Sinners",
       "year": "2025",
       "type": "Movie",
-      "genre": "Fantasy / Horror",
-      "rating": "8.8",
-      "tagline": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-      "detail": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg') center/cover",
+      "genre": "Horror / Thriller",
+      "rating": "7.5",
+      "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
       "section": "kills"
     },
     {
       "id": 21,
-      "tmdbId": 927,
-      "title": "Gremlins",
-      "year": "1984",
+      "tmdbId": 694,
+      "title": "The Shining",
+      "year": "1980",
       "type": "Movie",
-      "genre": "Fantasy / Horror",
-      "rating": "7.2",
-      "tagline": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
-      "detail": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg') center/cover",
+      "genre": "Horror / Thriller",
+      "rating": "8.2",
+      "tagline": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "detail": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg') center/cover",
       "section": "kills"
     },
     {
       "id": 22,
-      "tmdbId": 1622,
-      "title": "Supernatural",
-      "year": "2005",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.3",
-      "tagline": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
-      "detail": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 23,
       "tmdbId": 124364,
       "title": "FROM",
       "year": "2022",
@@ -815,6 +802,19 @@
       "tagline": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "detail": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 23,
+      "tmdbId": 1622,
+      "title": "Supernatural",
+      "year": "2005",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "8.3",
+      "tagline": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
+      "detail": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way. ",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg') center/cover",
       "section": "tv"
     },
     {
@@ -884,6 +884,19 @@
     },
     {
       "id": 29,
+      "tmdbId": 8974,
+      "title": "Hell Girl",
+      "year": "2005",
+      "type": "TV",
+      "genre": "Mystery",
+      "rating": "8.1",
+      "tagline": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+      "detail": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/l50Wjrt2m362DjsKZVTpU2sp5L5.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 30,
       "tmdbId": 117488,
       "title": "Yellowjackets",
       "year": "2021",
@@ -896,7 +909,7 @@
       "section": "tv"
     },
     {
-      "id": 30,
+      "id": 31,
       "tmdbId": 61374,
       "title": "Tokyo Ghoul",
       "year": "2014",
@@ -906,19 +919,6 @@
       "tagline": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
       "detail": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 31,
-      "tmdbId": 8974,
-      "title": "Hell Girl",
-      "year": "2005",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "8.1",
-      "tagline": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
-      "detail": "A supernatural system allows people to take revenge by having other people sent to Hell via the services of a mysterious entity and her assistants who implement this system. Revenge, injustice, hatred, and the nature of human emotions are common themes throughout the series.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/l50Wjrt2m362DjsKZVTpU2sp5L5.jpg') center/cover",
       "section": "tv"
     },
     {
