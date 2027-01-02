@@ -1,69 +1,109 @@
 {
   "adult": false,
-  "backdrop_path": "/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
-  "belongs_to_collection": {
-    "id": 228446,
-    "name": "Insidious Collection",
-    "poster_path": "/fct5wsWu6niDIGRIC4aWEsN5Npa.jpg",
-    "backdrop_path": "/4AqPzs4OTdhZXU5kgkfqny01pvL.jpg"
-  },
-  "budget": 18000000,
-  "genres": [
+  "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+  "created_by": [
     {
-      "id": 27,
-      "name": "Horror"
-    },
-    {
-      "id": 53,
-      "name": "Thriller"
+      "id": 2347147,
+      "credit_id": "6088c7ca2da8460057c88d59",
+      "name": "John Griffin",
+      "original_name": "John Griffin",
+      "gender": 2,
+      "profile_path": "/lAIA3ECbx2ZtMUiOyqTbWNvKTdO.jpg"
     }
   ],
-  "homepage": "https://insidious.movie/",
-  "id": 1291595,
-  "imdb_id": "tt32393988",
+  "episode_run_time": [],
+  "first_air_date": "2022-02-20",
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    }
+  ],
+  "homepage": "https://www.mgmplus.com/series/from",
+  "id": 124364,
+  "in_production": true,
+  "languages": [
+    "en"
+  ],
+  "last_air_date": "2026-06-28",
+  "last_episode_to_air": {
+    "id": 6885601,
+    "name": "If a Tree Falls in the Forest…",
+    "overview": "Boyd’s quest to lead the residents home reaches a terrifying crossroads, and nothing will ever be the same again.",
+    "vote_average": 5.735,
+    "vote_count": 66,
+    "air_date": "2026-06-28",
+    "episode_number": 10,
+    "episode_type": "finale",
+    "production_code": null,
+    "runtime": 49,
+    "season_number": 4,
+    "show_id": 124364,
+    "still_path": "/vAOBJDpAKJyEzAj4lhfERVRKzfP.jpg"
+  },
+  "name": "FROM",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 922,
+      "logo_path": "/9aH86hGHVQfvhAqrDRv1EINoxua.png",
+      "name": "Epix",
+      "origin_country": "US"
+    },
+    {
+      "id": 6219,
+      "logo_path": "/89TXvQzvoKvyqD9EEogohzMJ8D6.png",
+      "name": "MGM+",
+      "origin_country": "US"
+    }
+  ],
+  "number_of_episodes": 40,
+  "number_of_seasons": 5,
   "origin_country": [
     "US"
   ],
   "original_language": "en",
-  "original_title": "Insidious: Out of the Further",
-  "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-  "popularity": 27.5424,
-  "poster_path": "/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
+  "original_name": "FROM",
+  "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+  "popularity": 221.2438,
+  "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
   "production_companies": [
     {
-      "id": 3287,
-      "logo_path": "/bz6GbCQQXGNE56LTW9dwgksW0Iw.png",
-      "name": "Screen Gems",
+      "id": 106544,
+      "logo_path": "/psd84iF7PTGrKf4yFOStKj8JbAh.png",
+      "name": "AGBO",
       "origin_country": "US"
     },
     {
-      "id": 11341,
-      "logo_path": "/eZuaGAonSPXsmXR44huTBXgPUSd.png",
-      "name": "Stage 6 Films",
+      "id": 51593,
+      "logo_path": "/qkmCZvtCAbNmRto9RdOd2mRm1IB.png",
+      "name": "Midnight Radio",
       "origin_country": "US"
     },
     {
-      "id": 76907,
-      "logo_path": "/ygMQtjsKX7BZkCQhQZY82lgnCUO.png",
-      "name": "Atomic Monster",
+      "id": 6805,
+      "logo_path": "/4774MDXAu1vsapNyTv1LK3S5Ww1.png",
+      "name": "Epix",
       "origin_country": "US"
     },
     {
-      "id": 22213,
-      "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
-      "name": "TSG Entertainment",
+      "id": 2230,
+      "logo_path": "/igOjospzsKQIbpuFCGhoN5F9icS.png",
+      "name": "MGM Television",
       "origin_country": "US"
     },
     {
-      "id": 314016,
-      "logo_path": "/m9hpJbTXQIJfGSqYqaYDboUyjac.png",
-      "name": "Blumhouse Atomic",
-      "origin_country": "US"
-    },
-    {
-      "id": 206395,
-      "logo_path": null,
-      "name": "Oren Peli Productions",
+      "id": 190164,
+      "logo_path": "/1ZjUvqLGbp5vUcY235LAvQyI6N3.png",
+      "name": "MGM+ Studios",
       "origin_country": "US"
     }
   ],
@@ -73,9 +113,58 @@
       "name": "United States"
     }
   ],
-  "release_date": "2026-08-19",
-  "revenue": 171842610,
-  "runtime": 106,
+  "seasons": [
+    {
+      "air_date": "2022-02-20",
+      "episode_count": 10,
+      "id": 192632,
+      "name": "Season 1",
+      "overview": "Disoriented travelers find themselves trapped in a mysterious town with no exit, where malevolent forces toy with their minds and hunt them by night.",
+      "poster_path": "/ps46NdLlH70ptDD8ailTL8TCZU3.jpg",
+      "season_number": 1,
+      "vote_average": 6.9
+    },
+    {
+      "air_date": "2023-04-23",
+      "episode_count": 10,
+      "id": 323757,
+      "name": "Season 2",
+      "overview": "Hidden truths about the nature and terrifying origins of the town begin to emerge, even as life for its residents is plunged into chaos by the arrival of mysterious newcomers.",
+      "poster_path": "/cJmfLHnF95XkoIr9as2bBK5cPeK.jpg",
+      "season_number": 2,
+      "vote_average": 6.5
+    },
+    {
+      "air_date": "2024-09-22",
+      "episode_count": 10,
+      "id": 391491,
+      "name": "Season 3",
+      "overview": "The weather grows colder, food is scarce, and every day is more difficult than the last. Will the fight for survival force the residents of town to sacrifice the very humanity that sets them apart from the monsters they fear?",
+      "poster_path": "/sj64QEEb6JM1CdCfXHaIbA3WPx8.jpg",
+      "season_number": 3,
+      "vote_average": 6.4
+    },
+    {
+      "air_date": "2026-04-19",
+      "episode_count": 10,
+      "id": 430163,
+      "name": "Season 4",
+      "overview": "The closer the town residents get to the answers they seek, the more terrifying their search becomes. Who is the Man in Yellow, and what does he want? Will Jade and Tabitha’s revelation be the key to finally going home? How much longer can Boyd hold the town together, even as his body and mind are falling apart? And what role will the town’s most recent arrival play in the events to come? Season Four will open doors that some in town will end up wishing had remained closed.",
+      "poster_path": "/ltlz5IHLpaXQStXGmMbehfnIskZ.jpg",
+      "season_number": 4,
+      "vote_average": 6.1
+    },
+    {
+      "air_date": null,
+      "episode_count": 0,
+      "id": 566211,
+      "name": "Season 5",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 5,
+      "vote_average": 0
+    }
+  ],
   "softcore": false,
   "spoken_languages": [
     {
@@ -84,11 +173,10 @@
       "name": "English"
     }
   ],
-  "status": "Released",
-  "tagline": "Evil found a way out.",
-  "title": "Insidious: Out of the Further",
-  "video": false,
-  "vote_average": 7.574,
-  "vote_count": 1222,
-  "media_type": "movie"
+  "status": "Returning Series",
+  "tagline": "Every road leads here. No road leads out.",
+  "type": "Scripted",
+  "vote_average": 8.478,
+  "vote_count": 4604,
+  "media_type": "tv"
 }

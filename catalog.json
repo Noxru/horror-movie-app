@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:03:02.051Z",
+  "generated_at": "2027-01-02T10:22:13.117Z",
   "sections": {
     "new": [
       {
@@ -9,7 +9,7 @@
         "year": "2026",
         "type": "Movie",
         "genre": "Horror",
-        "rating": "7.5",
+        "rating": "7.4",
         "tagline": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "detail": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg') center/cover",
@@ -175,19 +175,6 @@
       },
       {
         "id": 15,
-        "tmdbId": 175168,
-        "title": "Lust of the Dead",
-        "year": "2012",
-        "type": "Movie",
-        "genre": "Horror",
-        "rating": "6.5",
-        "tagline": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
-        "detail": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fyiGTyzQV3vcuwEAoOFRmoT2L1m.jpg') center/cover",
-        "section": "kills"
-      },
-      {
-        "id": 16,
         "tmdbId": 1083381,
         "title": "Backrooms",
         "year": "2026",
@@ -200,7 +187,7 @@
         "section": "kills"
       },
       {
-        "id": 17,
+        "id": 16,
         "tmdbId": 1381071,
         "title": "Godzilla Minus Zero",
         "year": "2026",
@@ -213,7 +200,7 @@
         "section": "kills"
       },
       {
-        "id": 18,
+        "id": 17,
         "tmdbId": 1400837,
         "title": "Other Mommy",
         "year": "2026",
@@ -226,20 +213,20 @@
         "section": "kills"
       },
       {
-        "id": 19,
-        "tmdbId": 1233413,
-        "title": "Sinners",
-        "year": "2025",
+        "id": 18,
+        "tmdbId": 175168,
+        "title": "Lust of the Dead",
+        "year": "2012",
         "type": "Movie",
-        "genre": "Horror / Thriller",
-        "rating": "7.5",
-        "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-        "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+        "genre": "Horror",
+        "rating": "6.5",
+        "tagline": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
+        "detail": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fyiGTyzQV3vcuwEAoOFRmoT2L1m.jpg') center/cover",
         "section": "kills"
       },
       {
-        "id": 20,
+        "id": 19,
         "tmdbId": 348,
         "title": "Alien",
         "year": "1979",
@@ -252,16 +239,29 @@
         "section": "kills"
       },
       {
-        "id": 21,
-        "tmdbId": 1291595,
-        "title": "Insidious: Out of the Further",
-        "year": "2026",
+        "id": 20,
+        "tmdbId": 1233413,
+        "title": "Sinners",
+        "year": "2025",
         "type": "Movie",
         "genre": "Horror / Thriller",
-        "rating": "7.6",
-        "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-        "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+        "rating": "7.5",
+        "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+        "section": "kills"
+      },
+      {
+        "id": 21,
+        "tmdbId": 694,
+        "title": "The Shining",
+        "year": "1980",
+        "type": "Movie",
+        "genre": "Horror / Thriller",
+        "rating": "8.2",
+        "tagline": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "detail": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg') center/cover",
         "section": "kills"
       }
     ],
@@ -294,19 +294,6 @@
       },
       {
         "id": 24,
-        "tmdbId": 71488,
-        "title": "Tales of the Bizarre",
-        "year": "1990",
-        "type": "TV",
-        "genre": "Mystery",
-        "rating": "7.8",
-        "tagline": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
-        "detail": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg') center/cover",
-        "section": "tv"
-      },
-      {
-        "id": 25,
         "tmdbId": 66732,
         "title": "Stranger Things",
         "year": "2016",
@@ -319,7 +306,7 @@
         "section": "tv"
       },
       {
-        "id": 26,
+        "id": 25,
         "tmdbId": 1402,
         "title": "The Walking Dead",
         "year": "2010",
@@ -332,7 +319,7 @@
         "section": "tv"
       },
       {
-        "id": 27,
+        "id": 26,
         "tmdbId": 1413,
         "title": "American Horror Story",
         "year": "2011",
@@ -345,20 +332,20 @@
         "section": "tv"
       },
       {
-        "id": 28,
-        "tmdbId": 76759,
-        "title": "GeGeGe no Kitaro",
-        "year": "2018",
+        "id": 27,
+        "tmdbId": 71488,
+        "title": "Tales of the Bizarre",
+        "year": "1990",
         "type": "TV",
-        "genre": "Horror",
-        "rating": "7.1",
-        "tagline": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
-        "detail": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
-        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/14ZF1DjU9Ty03sm9kr4PClJiQX9.jpg') center/cover",
+        "genre": "Mystery",
+        "rating": "7.8",
+        "tagline": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
+        "detail": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg') center/cover",
         "section": "tv"
       },
       {
-        "id": 29,
+        "id": 28,
         "tmdbId": 42009,
         "title": "Black Mirror",
         "year": "2011",
@@ -371,7 +358,7 @@
         "section": "tv"
       },
       {
-        "id": 30,
+        "id": 29,
         "tmdbId": 61374,
         "title": "Tokyo Ghoul",
         "year": "2014",
@@ -384,7 +371,7 @@
         "section": "tv"
       },
       {
-        "id": 31,
+        "id": 30,
         "tmdbId": 117488,
         "title": "Yellowjackets",
         "year": "2021",
@@ -394,6 +381,19 @@
         "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
         "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
         "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg') center/cover",
+        "section": "tv"
+      },
+      {
+        "id": 31,
+        "tmdbId": 76759,
+        "title": "GeGeGe no Kitaro",
+        "year": "2018",
+        "type": "TV",
+        "genre": "Horror",
+        "rating": "7.1",
+        "tagline": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
+        "detail": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
+        "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/14ZF1DjU9Ty03sm9kr4PClJiQX9.jpg') center/cover",
         "section": "tv"
       }
     ],
@@ -538,7 +538,7 @@
       "year": "2026",
       "type": "Movie",
       "genre": "Horror",
-      "rating": "7.5",
+      "rating": "7.4",
       "tagline": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "detail": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg') center/cover",
@@ -702,19 +702,6 @@
     },
     {
       "id": 15,
-      "tmdbId": 175168,
-      "title": "Lust of the Dead",
-      "year": "2012",
-      "type": "Movie",
-      "genre": "Horror",
-      "rating": "6.5",
-      "tagline": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
-      "detail": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fyiGTyzQV3vcuwEAoOFRmoT2L1m.jpg') center/cover",
-      "section": "kills"
-    },
-    {
-      "id": 16,
       "tmdbId": 1083381,
       "title": "Backrooms",
       "year": "2026",
@@ -727,7 +714,7 @@
       "section": "kills"
     },
     {
-      "id": 17,
+      "id": 16,
       "tmdbId": 1381071,
       "title": "Godzilla Minus Zero",
       "year": "2026",
@@ -740,7 +727,7 @@
       "section": "kills"
     },
     {
-      "id": 18,
+      "id": 17,
       "tmdbId": 1400837,
       "title": "Other Mommy",
       "year": "2026",
@@ -753,20 +740,20 @@
       "section": "kills"
     },
     {
-      "id": 19,
-      "tmdbId": 1233413,
-      "title": "Sinners",
-      "year": "2025",
+      "id": 18,
+      "tmdbId": 175168,
+      "title": "Lust of the Dead",
+      "year": "2012",
       "type": "Movie",
-      "genre": "Horror / Thriller",
-      "rating": "7.5",
-      "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-      "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+      "genre": "Horror",
+      "rating": "6.5",
+      "tagline": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
+      "detail": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fyiGTyzQV3vcuwEAoOFRmoT2L1m.jpg') center/cover",
       "section": "kills"
     },
     {
-      "id": 20,
+      "id": 19,
       "tmdbId": 348,
       "title": "Alien",
       "year": "1979",
@@ -779,16 +766,29 @@
       "section": "kills"
     },
     {
-      "id": 21,
-      "tmdbId": 1291595,
-      "title": "Insidious: Out of the Further",
-      "year": "2026",
+      "id": 20,
+      "tmdbId": 1233413,
+      "title": "Sinners",
+      "year": "2025",
       "type": "Movie",
       "genre": "Horror / Thriller",
-      "rating": "7.6",
-      "tagline": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "detail": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/8cT4UySP5VmojUyntoBhkQlfxVw.jpg') center/cover",
+      "rating": "7.5",
+      "tagline": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "detail": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg') center/cover",
+      "section": "kills"
+    },
+    {
+      "id": 21,
+      "tmdbId": 694,
+      "title": "The Shining",
+      "year": "1980",
+      "type": "Movie",
+      "genre": "Horror / Thriller",
+      "rating": "8.2",
+      "tagline": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "detail": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg') center/cover",
       "section": "kills"
     },
     {
@@ -819,19 +819,6 @@
     },
     {
       "id": 24,
-      "tmdbId": 71488,
-      "title": "Tales of the Bizarre",
-      "year": "1990",
-      "type": "TV",
-      "genre": "Mystery",
-      "rating": "7.8",
-      "tagline": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
-      "detail": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg') center/cover",
-      "section": "tv"
-    },
-    {
-      "id": 25,
       "tmdbId": 66732,
       "title": "Stranger Things",
       "year": "2016",
@@ -844,7 +831,7 @@
       "section": "tv"
     },
     {
-      "id": 26,
+      "id": 25,
       "tmdbId": 1402,
       "title": "The Walking Dead",
       "year": "2010",
@@ -857,7 +844,7 @@
       "section": "tv"
     },
     {
-      "id": 27,
+      "id": 26,
       "tmdbId": 1413,
       "title": "American Horror Story",
       "year": "2011",
@@ -870,20 +857,20 @@
       "section": "tv"
     },
     {
-      "id": 28,
-      "tmdbId": 76759,
-      "title": "GeGeGe no Kitaro",
-      "year": "2018",
+      "id": 27,
+      "tmdbId": 71488,
+      "title": "Tales of the Bizarre",
+      "year": "1990",
       "type": "TV",
-      "genre": "Horror",
-      "rating": "7.1",
-      "tagline": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
-      "detail": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
-      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/14ZF1DjU9Ty03sm9kr4PClJiQX9.jpg') center/cover",
+      "genre": "Mystery",
+      "rating": "7.8",
+      "tagline": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
+      "detail": "Inspired by American TV movies like \"Hitchcock Theater\" and \"The Twilight Zone,\" the show features multiple works with Tamori as the storyteller and actors as the main characters. While horror and supernatural themes are predominant, a variety of genres like comedy and drama are also produced. Most episodes, however, have a bad ending.",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/7XVTRl17sNGh8tRzSczEZXaiwPG.jpg') center/cover",
       "section": "tv"
     },
     {
-      "id": 29,
+      "id": 28,
       "tmdbId": 42009,
       "title": "Black Mirror",
       "year": "2011",
@@ -896,7 +883,7 @@
       "section": "tv"
     },
     {
-      "id": 30,
+      "id": 29,
       "tmdbId": 61374,
       "title": "Tokyo Ghoul",
       "year": "2014",
@@ -909,7 +896,7 @@
       "section": "tv"
     },
     {
-      "id": 31,
+      "id": 30,
       "tmdbId": 117488,
       "title": "Yellowjackets",
       "year": "2021",
@@ -919,6 +906,19 @@
       "tagline": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
       "detail": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
       "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg') center/cover",
+      "section": "tv"
+    },
+    {
+      "id": 31,
+      "tmdbId": 76759,
+      "title": "GeGeGe no Kitaro",
+      "year": "2018",
+      "type": "TV",
+      "genre": "Horror",
+      "rating": "7.1",
+      "tagline": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
+      "detail": "Nearly twenty years into the 21st century, people have forgotten the existence of Yokai. When a number of unexplainable phenomena plague adults of the human world with confusion and chaos, thirteen-year-old Mana writes a letter to the Yokai Post in search of answers, only to be greeted by GeGeGe no Kitaro...",
+      "background": "linear-gradient(rgba(10,5,10,.25), rgba(10,5,10,.7)), url('https://image.tmdb.org/t/p/w500/14ZF1DjU9Ty03sm9kr4PClJiQX9.jpg') center/cover",
       "section": "tv"
     },
     {
